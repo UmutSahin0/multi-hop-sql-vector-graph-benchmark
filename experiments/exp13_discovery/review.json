@@ -1,0 +1,53 @@
+{
+  "archive": {
+    "wl_exact_candidate_set": 120,
+    "cases": 120,
+    "rewired_answer_changes": 120,
+    "policy_answer_changes": 2640
+  },
+  "pages_at_24_rows": {
+    "bulletins": 1,
+    "playbooks": 1,
+    "incidents": 5
+  },
+  "language": {
+    "tfidf": {
+      "per_stage_out_of_12": [
+        {
+          "top1": 1,
+          "top3": 1
+        },
+        {
+          "top1": 2,
+          "top3": 2
+        },
+        {
+          "top1": 1,
+          "top3": 1
+        }
+      ],
+      "all_three_out_of_12": 0,
+      "all_three_within_top3_out_of_12": 0,
+      "direct_symptom_to_action_top1_out_of_12": 0
+    },
+    "e5": {
+      "per_stage_out_of_12": [
+        {
+          "top1": 6,
+          "top3": 10
+        },
+        {
+          "top1": 8,
+          "top3": 9
+        },
+        {
+          "top1": 7,
+          "top3": 9
+        }
+      ],
+      "all_three_out_of_12": 2,
+      "all_three_within_top3_out_of_12": 5,
+      "direct_symptom_to_action_top1_out_of_12": 2
+    }
+  }
+}

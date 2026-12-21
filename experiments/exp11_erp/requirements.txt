@@ -1,0 +1,9 @@
+reportlab==4.4.10
+pypdf>=5,<7
+networkx>=3.4,<4
+numpy>=1.26,<3
+sentence-transformers>=3.3,<6
+qdrant-client>=1.13,<2
+threadpoolctl>=3.5,<4
+anthropic>=2.22,<3
+python-dotenv>=1,<2

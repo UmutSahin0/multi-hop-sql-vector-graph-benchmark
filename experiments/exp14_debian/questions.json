@@ -1,0 +1,242 @@
+[
+  {
+    "id": "Q677ceda8",
+    "question": "Which shortest declared package path leads from the DocBook document production suite developed for authoring and publishing manuals to the helper executables for displaying inline graphics in the w3m terminal browser? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qcc40f164",
+    "question": "Which shortest declared package path leads from the PHPUnit component providing value objects for units of PHP source code to Larry Wall's full Practical Extraction and Report Language distribution? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qc134c2d2",
+    "question": "Which shortest declared package path leads from the lightweight embedded JavaScript interpreter designed for small size and simplicity to the FastCGI process manager binary for PHP version 8.2? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q70db4241",
+    "question": "Which shortest declared package path leads from the CMake build infrastructure used by the ament ecosystem in ROS 2 to the English part-of-speech dictionaries and n-gram data used by Festival speech synthesis voices? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q10bff6de",
+    "question": "Which shortest declared package path leads from the hardware operability diagnostic program that can submit findings to the Linux hardware database to the package that adds full localization support to Debian's package configuration prompts? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qe0d82812",
+    "question": "Which shortest declared package path leads from the command-line utility that captures a WebKit page as SVG or TIFF among other formats to the freedesktop.org common file type database and MIME specification? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qf00f2e52",
+    "question": "Which shortest declared package path leads from the engine for the humorous top-down adventure starring Dink Smallwood to the essential GNU message translation commands supplied in the base system? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q78724e91",
+    "question": "Which shortest declared package path leads from the driving game built around a simulated automobile obstacle course to the Persistence of Vision renderer for tracing rays in three-dimensional scenes? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qef710cc2",
+    "question": "Which shortest declared package path leads from a graphical pad for inserting characters with the mouse when a keyboard lacks the relevant keys to the graphical configuration wizard for the Doxygen documentation generator? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q8f2905ef",
+    "question": "Which shortest declared package path leads from the GNU Fortran 95 cross compiler targeting HP PA-RISC Linux to the standard Linux system utility collection that includes the kernel log, block device listing and hardware clock commands? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q4ce384a8",
+    "question": "Which shortest declared package path leads from the user programs for Project Athena's instant notification system to the reduced GNU troff suite required by the base installation? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qc4d69c3c",
+    "question": "Which shortest declared package path leads from the convolution reverberation engine for the JACK audio system to the X server that draws to a virtual framebuffer without a physical screen? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qb86e688c",
+    "question": "Which shortest declared package path leads from the fast init implementation derived from EeePC startup code that provides /sbin/init to the generator of machine-readable library interface descriptions for GLib objects? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qf5860280",
+    "question": "Which shortest declared package path leads from the FreeDict lexicon for looking up Turkish translations of German words over DICT to the enhanced Berkeley C shell with TENEX-style editing? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q5629c9d1",
+    "question": "Which shortest declared package path leads from the add-on for computing accrued interest in plain-text hledger accounts to the minimal Type 1 Computer Modern and European Computer Modern font set for TeX? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q8ad733f8",
+    "question": "Which shortest declared package path leads from the old cluster locking utility used by Vdsm to the standalone solver for linear programs that can include integer variables? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q0816318a",
+    "question": "Which shortest declared package path leads from the shell utility for displaying details of Android application archives to the module for accessing KDE System Guard from Qt's declarative QML environment? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q40b5b9ab",
+    "question": "Which shortest declared package path leads from the blue edition of the GNOME Colors desktop icon set to the JavaScript-targeting language emphasizing functional style with less boilerplate as well as imperative and object-oriented improvements? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q8a9f7e41",
+    "question": "Which shortest declared package path leads from the AppStream utility that composes software metadata catalogs by scanning directory trees to Avahi's daemon for automatically assigning IPv4 link-local addresses? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q06e3385c",
+    "question": "Which shortest declared package path leads from the utility for keeping a locally edited website in sync with remote FTP or WebDAV hosting to the full OpenJDK 17 developer toolkit intended for systems without a display? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q88292eec",
+    "question": "Which shortest declared package path leads from the official KDE collection of general desktop utilities to the optional nonstandard lexicons for the Simple Kana to Kanji conversion system? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q51e92a96",
+    "question": "Which shortest declared package path leads from the Blumlein shuffler that adapts binaural stereo recordings for loudspeakers to the operating system metadata collection used by libosinfo? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q008cd345",
+    "question": "Which shortest declared package path leads from the beginner's drill game for recognizing Japanese hiragana and katakana to the third generation of the Insidious Big Brother contact database for Emacs? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q1c5524d0",
+    "question": "Which shortest declared package path leads from the NOAO astronomical observation reduction suite for IRAF to the system bus service for controlling mobile broadband modems? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qc07a18bc",
+    "question": "Which shortest declared package path leads from the public domain collection of portable Common Lisp utilities named after an ancient Egyptian city to the MIT regression testing framework for Common Lisp programs? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q31201f34",
+    "question": "Which shortest declared package path leads from the GNOME file manager add-on for rapidly previewing selected files in Nautilus to the GNU utility that turns lines read from standard input into concurrent shell jobs? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qd77913e9",
+    "question": "Which shortest declared package path leads from the greylisting policy server for Postfix mail delivery to the standalone command-line utility for the original Lempel-Ziv-Markov chain compression format? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qe4731ea1",
+    "question": "Which shortest declared package path leads from the X2Go thin client device rules for recognizing smart card readers to the filesystem integrity monitor that compares against a baseline and permits excluding active logs? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qadb8b18f",
+    "question": "Which shortest declared package path leads from the event and task manager that keeps its calendar in plain text files to the core D-Bus services of the assistive technology provider interface? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qca058137",
+    "question": "Which shortest declared package path leads from the Occitan to French language data for the Apertium translation engine to the base TCP/IP data files defining services, protocols and network numbers? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q83b8293c",
+    "question": "Which shortest declared package path leads from the non-destructive camera raw developer with OpenMP support that can also process non-raw photos to the daemon of the administrative policy framework formerly known as PolicyKit? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qfe855ecc",
+    "question": "Which shortest declared package path leads from KDE's integrated environment for developing C and C++ programs to the command-line utility for manipulating Intel x86 processor microcode? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q579e4041",
+    "question": "Which shortest declared package path leads from the native GNOME desktop application for reading Wikipedia to the standard user reference pages for working with a GNU/Linux system? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q83c1c31a",
+    "question": "Which shortest declared package path leads from the converter that pulls an ISO 9660 disc image from Nero's proprietary recording format to the Debian-specific bundle of small system commands including run-parts? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q7d1cb77b",
+    "question": "Which shortest declared package path leads from the Java coverage analyzer that measures which portions of source code are exercised by tests to the optional libraries for Apache's Ant build system for Java? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q70e3078e",
+    "question": "Which shortest declared package path leads from the X terminal emulator with built-in Thai keyboard input to the additional fonts used for multilingual PostScript output from Emacs? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q68019282",
+    "question": "Which shortest declared package path leads from the GTK multi-pane chat application supporting multiple IRC servers to the utility that finds and merges duplicate file extents on disk? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qb1c47b7e",
+    "question": "Which shortest declared package path leads from sample proof exercises and program verification problems for Why3 to the minimal Microsoft-signed loader that hands off to another bootloader during Secure Boot? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q66955ebc",
+    "question": "Which shortest declared package path leads from the interactive simulator of gravitational forces in configurable universes to the GTK version 4 integration for the Intelligent Input Bus? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qee3751f9",
+    "question": "Which shortest declared package path leads from the FreeDict database for translating French entries to English using DICT to the desktop dictionary reader using WebKit for displaying entries from multiple formats? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q0f7ff7e5",
+    "question": "Which shortest declared package path leads from the supplementary hardware driver bundle for the LCDproc display daemon to the files enabling Lomiri as a login manager choice? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qe37b62af",
+    "question": "Which shortest declared package path leads from the multi-language source browser that indexes code for querying through a graphical interface to the SGML parsing utilities maintained by the OpenJade group? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q887d9f59",
+    "question": "Which shortest declared package path leads from the runtime component model from LibreOffice that can be used outside the office applications to the private runtime libraries on which LibreOffice's public UNO libraries depend? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q086a6e64",
+    "question": "Which shortest declared package path leads from the shell client for administering Schleuder mailing lists and subscriptions to the configuration parsing lens definitions needed by libaugeas0? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q9dac8c38",
+    "question": "Which shortest declared package path leads from the executable for the OpenResty fork of the just-in-time Lua interpreter to the early startup utility collection linked against the small klibc C runtime? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q58d0aea4",
+    "question": "Which shortest declared package path leads from the server component of a MySQL-backed Perl pastebin with syntax coloring for over 120 languages to the Ceph service that runs an individual object storage daemon? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q4a76699e",
+    "question": "Which shortest declared package path leads from the archiver commands for writing and reading the ZArchive format with Zstandard compression to the convenience bundle for installing version four of the Exim mail transport agent? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qf954a354",
+    "question": "Which shortest declared package path leads from the algebra program for computing Groebner bases in both commutative and noncommutative settings to the statistical data generation tools, simulator and demos for predictive text entry? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qe9dbf714",
+    "question": "Which shortest declared package path leads from the anti-spam SMTP filter whose name expands to Software Against Unsolicited Commercial Email to the interactive International spelling corrector with its own family of language dictionaries? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q9cbf688b",
+    "question": "Which shortest declared package path leads from the Unix programs for accessing MS-DOS disks without mounting them to the C implementation of the Migemo incremental Japanese search executable? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q09aae2a4",
+    "question": "Which shortest declared package path leads from the Brazilian Portuguese HTML edition of the Ubuntu package creation handbook to the complete GNU implementation of the troff typesetting suite? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q883f16c7",
+    "question": "Which shortest declared package path leads from the FreeDict lexicon for looking up German translations of Khasi words to the lightweight server for launching standard CGI programs through FastCGI? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q84b2b3d8",
+    "question": "Which shortest declared package path leads from the Dovecot daemon that lets mail clients retrieve messages using POP3 to the command-line utilities for accessing disks formatted with Apple's extended hierarchical file system? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q6d8bb0bb",
+    "question": "Which shortest declared package path leads from the Emacs front end for Ecasound multitrack recording and effects to the X Window System's 100-dot-per-inch bitmap fonts converted from ISO 10646-1? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qb604f392",
+    "question": "Which shortest declared package path leads from the command-line GraphQL client and Go source generator to the main graphical desktop shell used by GNOME? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q1f42c9ab",
+    "question": "Which shortest declared package path leads from the Python Robot OS bundle that adds the robot system to ROS base but omits xacro to the D-Bus service file that launches the signon user interface for online accounts? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q813206c6",
+    "question": "Which shortest declared package path leads from the GTK comic reader descended from Comix to the full desktop metapackage built around Nautilus and the GTK desktop shell, including the extra applications beyond the core? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Qaaadf90c",
+    "question": "Which shortest declared package path leads from the lm-sensors daemon that translates temperature readings into PWM settings for cooling fans to the command-line compiler for HTML templates with double curly brace expressions that can be embedded in browser script tags? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q68813da0",
+    "question": "Which shortest declared package path leads from the APT settings fragment that enables downloads of large application icons to the translation resources for KDE's K3b optical disc authoring program? Give the package names in order and cite the field for each step."
+  },
+  {
+    "id": "Q50f17035",
+    "question": "Which shortest declared package path leads from the shell tool for extracting all or selected video titles from a DVD to the second-generation Links browser that can switch between graphical and text displays? Give the package names in order and cite the field for each step."
+  }
+]

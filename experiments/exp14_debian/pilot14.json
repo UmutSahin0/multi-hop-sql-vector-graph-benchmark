@@ -1,0 +1,30 @@
+[
+  {
+    "id": "P1",
+    "question": "Which shortest declared package path leads from the language for drawing diagrams in Euclidean geometry to the command that turns TeX's device-independent output into PNG images? Give the package names in order and cite the field for each step.",
+    "source": "eukleides",
+    "target": "dvipng",
+    "hops": 3
+  },
+  {
+    "id": "P2",
+    "question": "Which shortest declared package path leads from the utility that extracts function prototypes from C source files to the extension that lets GNOME Software handle Flatpak applications? Give the package names in order and cite the field for each step.",
+    "source": "cproto",
+    "target": "gnome-software-plugin-flatpak",
+    "hops": 8
+  },
+  {
+    "id": "P3",
+    "question": "Which shortest declared package path leads from the graphical analysis program for kernel function tracing data to the theme editing tools for KDE personal information management applications? Give the package names in order and cite the field for each step.",
+    "source": "kernelshark",
+    "target": "kdepim-themeeditors",
+    "hops": 13
+  },
+  {
+    "id": "P4",
+    "question": "Which shortest declared package path leads from the bundle of SQLite prerequisites for Roundcube webmail to the unit testing framework for scripts written for Bourne-compatible shells? Give the package names in order and cite the field for each step.",
+    "source": "roundcube-sqlite3",
+    "target": "shunit2",
+    "hops": 19
+  }
+]

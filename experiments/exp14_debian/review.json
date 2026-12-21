@@ -1,0 +1,97 @@
+{
+  "versions": 63440,
+  "packages": 63436,
+  "descriptions": 61089,
+  "pages_of_24_names": 2644,
+  "passages": 64185,
+  "scopes": {
+    "core": {
+      "edges": 247686,
+      "max_degree": 332,
+      "largest_scc": 7,
+      "cyclic_groups": 58
+    },
+    "recommended": {
+      "edges": 276403,
+      "max_degree": 648,
+      "largest_scc": 243,
+      "cyclic_groups": 960
+    },
+    "declared": {
+      "edges": 299188,
+      "max_degree": 743,
+      "largest_scc": 6578,
+      "cyclic_groups": 1799
+    }
+  },
+  "questions": 60,
+  "multiple_shortest": 37,
+  "distinct_internal": 266,
+  "most_reused_internal": [
+    [
+      "debconf",
+      32
+    ],
+    [
+      "libc6",
+      26
+    ],
+    [
+      "apt",
+      22
+    ],
+    [
+      "apt-utils",
+      17
+    ],
+    [
+      "synaptic",
+      13
+    ]
+  ],
+  "mandatory_internal": [
+    [
+      "debconf",
+      24
+    ],
+    [
+      "libc6",
+      20
+    ],
+    [
+      "apt",
+      15
+    ],
+    [
+      "apt-utils",
+      9
+    ],
+    [
+      "doc-base",
+      9
+    ]
+  ],
+  "mandatory_internal_16_20": [
+    [
+      "apt",
+      3
+    ],
+    [
+      "debconf",
+      3
+    ],
+    [
+      "apt-utils",
+      2
+    ],
+    [
+      "libc6",
+      2
+    ],
+    [
+      "ayatana-indicator-power",
+      2
+    ]
+  ],
+  "needs_suggests_for_shortest": 54
+}

@@ -1,0 +1,240 @@
+{"id": "R16-1", "length": 5, "method": "sql", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040"]}
+{"id": "R16-1", "length": 5, "method": "vector", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040"]}
+{"id": "R16-1", "length": 5, "method": "graph", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040"]}
+{"id": "R16-1", "length": 5, "method": "graph_embedding", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040"]}
+{"id": "R16-1", "length": 10, "method": "sql", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040", "RFC3168", "RFC2474", "RFC1349", "RFC1195", "RFC5304"]}
+{"id": "R16-1", "length": 10, "method": "vector", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040", "RFC3168", "RFC2474", "RFC9110", "RFC1195", "RFC5304"]}
+{"id": "R16-1", "length": 10, "method": "graph", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040", "RFC3168", "RFC2474", "RFC1349", "RFC1195", "RFC5304"]}
+{"id": "R16-1", "length": 10, "method": "graph_embedding", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040", "RFC3168", "RFC2474", "RFC1349", "RFC1195", "RFC5304"]}
+{"id": "R16-1", "length": 15, "method": "sql", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040", "RFC3168", "RFC2474", "RFC1349", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6002"]}
+{"id": "R16-1", "length": 15, "method": "vector", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040", "RFC3168", "RFC2474", "RFC9110", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6002"]}
+{"id": "R16-1", "length": 15, "method": "graph", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040", "RFC3168", "RFC2474", "RFC1349", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6002"]}
+{"id": "R16-1", "length": 15, "method": "graph_embedding", "path": ["RFC4719", "RFC5641", "RFC3931", "RFC9601", "RFC6040", "RFC3168", "RFC2474", "RFC1349", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6002"]}
+{"id": "R16-2", "length": 5, "method": "sql", "path": ["RFC7324", "RFC6378", "RFC7214", "RFC5586", "RFC3032"]}
+{"id": "R16-2", "length": 5, "method": "vector", "path": ["RFC7324", "RFC7347", "RFC7214", "RFC7212", "RFC3032"]}
+{"id": "R16-2", "length": 5, "method": "graph", "path": ["RFC7324", "RFC6378", "RFC7214", "RFC5586", "RFC3032"]}
+{"id": "R16-2", "length": 5, "method": "graph_embedding", "path": ["RFC7324", "RFC6378", "RFC7214", "RFC5586", "RFC3032"]}
+{"id": "R16-2", "length": 10, "method": "sql", "path": ["RFC7324", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349", "RFC1123"]}
+{"id": "R16-2", "length": 10, "method": "vector", "path": ["RFC7324", "RFC7347", "RFC7214", "RFC7212", "RFC3032", "RFC5462", "RFC8029", "RFC1122", "RFC9110", "RFC1123"]}
+{"id": "R16-2", "length": 10, "method": "graph", "path": ["RFC7324", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349", "RFC1123"]}
+{"id": "R16-2", "length": 10, "method": "graph_embedding", "path": ["RFC7324", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349", "RFC1123"]}
+{"id": "R16-2", "length": 15, "method": "sql", "path": ["RFC7324", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349", "RFC1123", "RFC1035", "RFC4343", "RFC5890", "RFC3490", "RFC5891"]}
+{"id": "R16-2", "length": 15, "method": "vector", "path": ["RFC7324", "RFC7347", "RFC7214", "RFC7212", "RFC3032", "RFC5462", "RFC8029", "RFC1122", "RFC9110", "RFC1123", "RFC1535", "RFC4343", "RFC5890", "RFC3490", "RFC5891"]}
+{"id": "R16-2", "length": 15, "method": "graph", "path": ["RFC7324", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349", "RFC1123", "RFC2181", "RFC4343", "RFC5890", "RFC3490", "RFC5891"]}
+{"id": "R16-2", "length": 15, "method": "graph_embedding", "path": ["RFC7324", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349", "RFC1123", "RFC2181", "RFC4343", "RFC5890", "RFC3490", "RFC5891"]}
+{"id": "R16-3", "length": 5, "method": "sql", "path": ["RFC2930", "RFC6895", "RFC1183", "RFC5864", "RFC8553"]}
+{"id": "R16-3", "length": 5, "method": "vector", "path": ["RFC2930", "RFC5395", "RFC1183", "RFC5864", "RFC8553"]}
+{"id": "R16-3", "length": 5, "method": "graph", "path": ["RFC2930", "RFC6895", "RFC1183", "RFC5864", "RFC8553"]}
+{"id": "R16-3", "length": 5, "method": "graph_embedding", "path": ["RFC2930", "RFC6895", "RFC1183", "RFC5864", "RFC8553"]}
+{"id": "R16-3", "length": 10, "method": "sql", "path": ["RFC2930", "RFC6895", "RFC1183", "RFC5864", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460"]}
+{"id": "R16-3", "length": 10, "method": "vector", "path": ["RFC2930", "RFC5395", "RFC1183", "RFC5864", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC1883"]}
+{"id": "R16-3", "length": 10, "method": "graph", "path": ["RFC2930", "RFC6895", "RFC1183", "RFC5864", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460"]}
+{"id": "R16-3", "length": 10, "method": "graph_embedding", "path": ["RFC2930", "RFC6895", "RFC1183", "RFC5864", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460"]}
+{"id": "R16-3", "length": 15, "method": "sql", "path": ["RFC2930", "RFC6895", "RFC1183", "RFC5864", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473", "RFC5063"]}
+{"id": "R16-3", "length": 15, "method": "vector", "path": ["RFC2930", "RFC5395", "RFC1183", "RFC5864", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC1883", "RFC3697", "RFC2205", "RFC6780", "RFC3473", "RFC5063"]}
+{"id": "R16-3", "length": 15, "method": "graph", "path": ["RFC2930", "RFC6895", "RFC1183", "RFC5864", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473", "RFC5063"]}
+{"id": "R16-3", "length": 15, "method": "graph_embedding", "path": ["RFC2930", "RFC6895", "RFC1183", "RFC5864", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473", "RFC5063"]}
+{"id": "R16-4", "length": 5, "method": "sql", "path": ["RFC5554", "RFC2743", "RFC5896", "RFC4120", "RFC8553"]}
+{"id": "R16-4", "length": 5, "method": "vector", "path": ["RFC5554", "RFC2743", "RFC5588", "RFC1510", "RFC8553"]}
+{"id": "R16-4", "length": 5, "method": "graph", "path": ["RFC5554", "RFC2743", "RFC5896", "RFC4120", "RFC8553"]}
+{"id": "R16-4", "length": 5, "method": "graph_embedding", "path": ["RFC5554", "RFC2743", "RFC5896", "RFC4120", "RFC8553"]}
+{"id": "R16-4", "length": 10, "method": "sql", "path": ["RFC5554", "RFC2743", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460"]}
+{"id": "R16-4", "length": 10, "method": "vector", "path": ["RFC5554", "RFC2743", "RFC5588", "RFC1510", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC1883"]}
+{"id": "R16-4", "length": 10, "method": "graph", "path": ["RFC5554", "RFC2743", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460"]}
+{"id": "R16-4", "length": 10, "method": "graph_embedding", "path": ["RFC5554", "RFC2743", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460"]}
+{"id": "R16-4", "length": 15, "method": "sql", "path": ["RFC5554", "RFC2743", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC4872", "RFC3471"]}
+{"id": "R16-4", "length": 15, "method": "vector", "path": ["RFC5554", "RFC2743", "RFC5588", "RFC1510", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC1883", "RFC3697", "RFC2205", "RFC6780", "RFC8131", "RFC3471"]}
+{"id": "R16-4", "length": 15, "method": "graph", "path": ["RFC5554", "RFC2743", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC4872", "RFC3471"]}
+{"id": "R16-4", "length": 15, "method": "graph_embedding", "path": ["RFC5554", "RFC2743", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC4872", "RFC3471"]}
+{"id": "R17-1", "length": 5, "method": "sql", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343"]}
+{"id": "R17-1", "length": 5, "method": "vector", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343"]}
+{"id": "R17-1", "length": 5, "method": "graph", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343"]}
+{"id": "R17-1", "length": 5, "method": "graph_embedding", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343"]}
+{"id": "R17-1", "length": 10, "method": "sql", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343", "RFC1035", "RFC1123", "RFC1349", "RFC1195", "RFC5304"]}
+{"id": "R17-1", "length": 10, "method": "vector", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343", "RFC1535", "RFC1123", "RFC9110", "RFC1195", "RFC5304"]}
+{"id": "R17-1", "length": 10, "method": "graph", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343", "RFC2181", "RFC1123", "RFC1349", "RFC1195", "RFC5304"]}
+{"id": "R17-1", "length": 10, "method": "graph_embedding", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343", "RFC2181", "RFC1123", "RFC1349", "RFC1195", "RFC5304"]}
+{"id": "R17-1", "length": 15, "method": "sql", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343", "RFC1035", "RFC1123", "RFC1349", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6001"]}
+{"id": "R17-1", "length": 15, "method": "vector", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343", "RFC1535", "RFC1123", "RFC9110", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6001"]}
+{"id": "R17-1", "length": 15, "method": "graph", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343", "RFC2181", "RFC1123", "RFC1349", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6001"]}
+{"id": "R17-1", "length": 15, "method": "graph_embedding", "path": ["RFC3491", "RFC5891", "RFC3490", "RFC5890", "RFC4343", "RFC2181", "RFC1123", "RFC1349", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6001"]}
+{"id": "R17-2", "length": 5, "method": "sql", "path": ["RFC8234", "RFC7271", "RFC6378", "RFC7214", "RFC5586"]}
+{"id": "R17-2", "length": 5, "method": "vector", "path": ["RFC8234", "RFC7271", "RFC7347", "RFC7214", "RFC7212"]}
+{"id": "R17-2", "length": 5, "method": "graph", "path": ["RFC8234", "RFC7271", "RFC6378", "RFC7214", "RFC5586"]}
+{"id": "R17-2", "length": 5, "method": "graph_embedding", "path": ["RFC8234", "RFC7271", "RFC6378", "RFC7214", "RFC5586"]}
+{"id": "R17-2", "length": 10, "method": "sql", "path": ["RFC8234", "RFC7271", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349"]}
+{"id": "R17-2", "length": 10, "method": "vector", "path": ["RFC8234", "RFC7271", "RFC7347", "RFC7214", "RFC7212", "RFC3032", "RFC5462", "RFC8029", "RFC1122", "RFC9110"]}
+{"id": "R17-2", "length": 10, "method": "graph", "path": ["RFC8234", "RFC7271", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349"]}
+{"id": "R17-2", "length": 10, "method": "graph_embedding", "path": ["RFC8234", "RFC7271", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349"]}
+{"id": "R17-2", "length": 15, "method": "sql", "path": ["RFC8234", "RFC7271", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349", "RFC1123", "RFC822", "RFC2822", "RFC5335", "RFC2045"]}
+{"id": "R17-2", "length": 15, "method": "vector", "path": ["RFC8234", "RFC7271", "RFC7347", "RFC7214", "RFC7212", "RFC3032", "RFC5462", "RFC8029", "RFC1122", "RFC9110", "RFC1123", "RFC822", "RFC2822", "RFC5504", "RFC2045"]}
+{"id": "R17-2", "length": 15, "method": "graph", "path": ["RFC8234", "RFC7271", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349", "RFC1123", "RFC822", "RFC2822", "RFC5335", "RFC2045"]}
+{"id": "R17-2", "length": 15, "method": "graph_embedding", "path": ["RFC8234", "RFC7271", "RFC6378", "RFC7214", "RFC5586", "RFC3032", "RFC5462", "RFC4379", "RFC1122", "RFC1349", "RFC1123", "RFC822", "RFC2822", "RFC5335", "RFC2045"]}
+{"id": "R17-3", "length": 5, "method": "sql", "path": ["RFC1508", "RFC2078", "RFC2743", "RFC5896", "RFC4120"]}
+{"id": "R17-3", "length": 5, "method": "vector", "path": ["RFC912", "RFC2078", "RFC2743", "RFC5588", "RFC1510"]}
+{"id": "R17-3", "length": 5, "method": "graph", "path": ["RFC912", "RFC1509", "RFC2744", "RFC5896", "RFC4120"]}
+{"id": "R17-3", "length": 5, "method": "graph_embedding", "path": ["RFC2078", "RFC1508", "RFC2743", "RFC5896", "RFC4120"]}
+{"id": "R17-3", "length": 10, "method": "sql", "path": ["RFC1508", "RFC2078", "RFC2743", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R17-3", "length": 10, "method": "vector", "path": ["RFC912", "RFC2078", "RFC2743", "RFC5588", "RFC1510", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R17-3", "length": 10, "method": "graph", "path": ["RFC2078", "RFC1508", "RFC2743", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R17-3", "length": 10, "method": "graph_embedding", "path": ["RFC2078", "RFC1508", "RFC2743", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R17-3", "length": 15, "method": "sql", "path": ["RFC1508", "RFC2078", "RFC2743", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC4872"]}
+{"id": "R17-3", "length": 15, "method": "vector", "path": ["RFC912", "RFC2078", "RFC2743", "RFC5588", "RFC1510", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC1883", "RFC3697", "RFC2205", "RFC6780", "RFC8131"]}
+{"id": "R17-3", "length": 15, "method": "graph", "path": ["RFC912", "RFC1509", "RFC2744", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC4872"]}
+{"id": "R17-3", "length": 15, "method": "graph_embedding", "path": ["RFC2078", "RFC1508", "RFC2743", "RFC5896", "RFC4120", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC4872"]}
+{"id": "R17-4", "length": 5, "method": "sql", "path": ["RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780"]}
+{"id": "R17-4", "length": 5, "method": "vector", "path": ["RFC3630", "RFC7138", "RFC6002", "RFC3473", "RFC6780"]}
+{"id": "R17-4", "length": 5, "method": "graph", "path": ["RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780"]}
+{"id": "R17-4", "length": 5, "method": "graph_embedding", "path": ["RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780"]}
+{"id": "R17-4", "length": 10, "method": "sql", "path": ["RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780"]}
+{"id": "R17-4", "length": 10, "method": "vector", "path": ["RFC3630", "RFC7138", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045", "RFC2780"]}
+{"id": "R17-4", "length": 10, "method": "graph", "path": ["RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780"]}
+{"id": "R17-4", "length": 10, "method": "graph_embedding", "path": ["RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780"]}
+{"id": "R17-4", "length": 15, "method": "sql", "path": ["RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC4120", "RFC5896"]}
+{"id": "R17-4", "length": 15, "method": "vector", "path": ["RFC3630", "RFC7138", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC1510", "RFC5588"]}
+{"id": "R17-4", "length": 15, "method": "graph", "path": ["RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC4120", "RFC5896"]}
+{"id": "R17-4", "length": 15, "method": "graph_embedding", "path": ["RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC4120", "RFC5896"]}
+{"id": "R18-1", "length": 5, "method": "sql", "path": ["RFC1341", "RFC1521", "RFC2045", "RFC5335", "RFC2822"]}
+{"id": "R18-1", "length": 5, "method": "vector", "path": ["RFC1521", "RFC1521", "RFC2045", "RFC5504", "RFC2822"]}
+{"id": "R18-1", "length": 5, "method": "graph", "path": ["RFC1341", "RFC1521", "RFC2045", "RFC5335", "RFC2822"]}
+{"id": "R18-1", "length": 5, "method": "graph_embedding", "path": ["RFC1341", "RFC1521", "RFC2045", "RFC5335", "RFC2822"]}
+{"id": "R18-1", "length": 10, "method": "sql", "path": ["RFC1341", "RFC1521", "RFC2045", "RFC5335", "RFC2822", "RFC822", "RFC1123", "RFC1349", "RFC1195", "RFC5304"]}
+{"id": "R18-1", "length": 10, "method": "vector", "path": ["RFC1521", "RFC1521", "RFC2045", "RFC5504", "RFC2822", "RFC822", "RFC1123", "RFC9110", "RFC1195", "RFC5304"]}
+{"id": "R18-1", "length": 10, "method": "graph", "path": ["RFC1341", "RFC1521", "RFC2045", "RFC5335", "RFC2822", "RFC822", "RFC1123", "RFC1349", "RFC1195", "RFC5304"]}
+{"id": "R18-1", "length": 10, "method": "graph_embedding", "path": ["RFC1341", "RFC1521", "RFC2045", "RFC5335", "RFC2822", "RFC822", "RFC1123", "RFC1349", "RFC1195", "RFC5304"]}
+{"id": "R18-1", "length": 15, "method": "sql", "path": ["RFC1341", "RFC1521", "RFC2045", "RFC5335", "RFC2822", "RFC822", "RFC1123", "RFC1349", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6001"]}
+{"id": "R18-1", "length": 15, "method": "vector", "path": ["RFC1521", "RFC1521", "RFC2045", "RFC5504", "RFC2822", "RFC822", "RFC1123", "RFC9110", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6001"]}
+{"id": "R18-1", "length": 15, "method": "graph", "path": ["RFC1341", "RFC1521", "RFC2045", "RFC5335", "RFC2822", "RFC822", "RFC1123", "RFC1349", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6001"]}
+{"id": "R18-1", "length": 15, "method": "graph_embedding", "path": ["RFC1341", "RFC1521", "RFC2045", "RFC5335", "RFC2822", "RFC822", "RFC1123", "RFC1349", "RFC1195", "RFC5304", "RFC6232", "RFC8918", "RFC5305", "RFC5307", "RFC6001"]}
+{"id": "R18-2", "length": 5, "method": "sql", "path": ["RFC4205", "RFC5307", "RFC6002", "RFC3473", "RFC6780"]}
+{"id": "R18-2", "length": 5, "method": "vector", "path": ["RFC5307", "RFC5307", "RFC6002", "RFC3473", "RFC6780"]}
+{"id": "R18-2", "length": 5, "method": "graph", "path": ["RFC4205", "RFC5307", "RFC6002", "RFC3473", "RFC6780"]}
+{"id": "R18-2", "length": 5, "method": "graph_embedding", "path": ["RFC4205", "RFC5307", "RFC6002", "RFC3473", "RFC6780"]}
+{"id": "R18-2", "length": 10, "method": "sql", "path": ["RFC4205", "RFC5307", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780"]}
+{"id": "R18-2", "length": 10, "method": "vector", "path": ["RFC5307", "RFC5307", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045", "RFC2780"]}
+{"id": "R18-2", "length": 10, "method": "graph", "path": ["RFC4205", "RFC5307", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780"]}
+{"id": "R18-2", "length": 10, "method": "graph_embedding", "path": ["RFC4205", "RFC5307", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780"]}
+{"id": "R18-2", "length": 15, "method": "sql", "path": ["RFC4205", "RFC5307", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC3263", "RFC2543"]}
+{"id": "R18-2", "length": 15, "method": "vector", "path": ["RFC5307", "RFC5307", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC3263", "RFC2543"]}
+{"id": "R18-2", "length": 15, "method": "graph", "path": ["RFC4205", "RFC5307", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC3263", "RFC2543"]}
+{"id": "R18-2", "length": 15, "method": "graph_embedding", "path": ["RFC4205", "RFC5307", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC3263", "RFC2543"]}
+{"id": "R18-3", "length": 5, "method": "sql", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780"]}
+{"id": "R18-3", "length": 5, "method": "vector", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780"]}
+{"id": "R18-3", "length": 5, "method": "graph", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780"]}
+{"id": "R18-3", "length": 5, "method": "graph_embedding", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780"]}
+{"id": "R18-3", "length": 10, "method": "sql", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780"]}
+{"id": "R18-3", "length": 10, "method": "vector", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045", "RFC2780"]}
+{"id": "R18-3", "length": 10, "method": "graph", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780"]}
+{"id": "R18-3", "length": 10, "method": "graph_embedding", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780"]}
+{"id": "R18-3", "length": 15, "method": "sql", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC6186", "RFC3501"]}
+{"id": "R18-3", "length": 15, "method": "vector", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC6186", "RFC9051"]}
+{"id": "R18-3", "length": 15, "method": "graph", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC6186", "RFC3501"]}
+{"id": "R18-3", "length": 15, "method": "graph_embedding", "path": ["RFC3468", "RFC3472", "RFC4201", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC6186", "RFC3501"]}
+{"id": "R18-4", "length": 5, "method": "sql", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC4203", "RFC6002"]}
+{"id": "R18-4", "length": 5, "method": "vector", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC7138", "RFC6002"]}
+{"id": "R18-4", "length": 5, "method": "graph", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC4203", "RFC6002"]}
+{"id": "R18-4", "length": 5, "method": "graph_embedding", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC4203", "RFC6002"]}
+{"id": "R18-4", "length": 10, "method": "sql", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460"]}
+{"id": "R18-4", "length": 10, "method": "vector", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC7138", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC3697", "RFC1883"]}
+{"id": "R18-4", "length": 10, "method": "graph", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460"]}
+{"id": "R18-4", "length": 10, "method": "graph_embedding", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460"]}
+{"id": "R18-4", "length": 15, "method": "sql", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553"]}
+{"id": "R18-4", "length": 15, "method": "vector", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC7138", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553"]}
+{"id": "R18-4", "length": 15, "method": "graph", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553"]}
+{"id": "R18-4", "length": 15, "method": "graph_embedding", "path": ["RFC8687", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553"]}
+{"id": "R19-1", "length": 5, "method": "sql", "path": ["RFC7957", "RFC5727", "RFC3265", "RFC2543", "RFC3263"]}
+{"id": "R19-1", "length": 5, "method": "vector", "path": ["RFC7957", "RFC5727", "RFC6665", "RFC2543", "RFC3263"]}
+{"id": "R19-1", "length": 5, "method": "graph", "path": ["RFC7957", "RFC5727", "RFC3265", "RFC2543", "RFC3263"]}
+{"id": "R19-1", "length": 5, "method": "graph_embedding", "path": ["RFC7957", "RFC5727", "RFC3265", "RFC2543", "RFC3263"]}
+{"id": "R19-1", "length": 10, "method": "sql", "path": ["RFC7957", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R19-1", "length": 10, "method": "vector", "path": ["RFC7957", "RFC5727", "RFC6665", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R19-1", "length": 10, "method": "graph", "path": ["RFC7957", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R19-1", "length": 10, "method": "graph_embedding", "path": ["RFC7957", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R19-1", "length": 15, "method": "sql", "path": ["RFC7957", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R19-1", "length": 15, "method": "vector", "path": ["RFC7957", "RFC5727", "RFC6665", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC1883", "RFC3697", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R19-1", "length": 15, "method": "graph", "path": ["RFC7957", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R19-1", "length": 15, "method": "graph_embedding", "path": ["RFC7957", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R19-2", "length": 5, "method": "sql", "path": ["RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473"]}
+{"id": "R19-2", "length": 5, "method": "vector", "path": ["RFC5786", "RFC3630", "RFC7138", "RFC6002", "RFC3473"]}
+{"id": "R19-2", "length": 5, "method": "graph", "path": ["RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473"]}
+{"id": "R19-2", "length": 5, "method": "graph_embedding", "path": ["RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473"]}
+{"id": "R19-2", "length": 10, "method": "sql", "path": ["RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045"]}
+{"id": "R19-2", "length": 10, "method": "vector", "path": ["RFC5786", "RFC3630", "RFC7138", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045"]}
+{"id": "R19-2", "length": 10, "method": "graph", "path": ["RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045"]}
+{"id": "R19-2", "length": 10, "method": "graph_embedding", "path": ["RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045"]}
+{"id": "R19-2", "length": 15, "method": "sql", "path": ["RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC6186"]}
+{"id": "R19-2", "length": 15, "method": "vector", "path": ["RFC5786", "RFC3630", "RFC7138", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC6186"]}
+{"id": "R19-2", "length": 15, "method": "graph", "path": ["RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC6186"]}
+{"id": "R19-2", "length": 15, "method": "graph_embedding", "path": ["RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC6186"]}
+{"id": "R19-3", "length": 5, "method": "sql", "path": ["RFC7892", "RFC7139", "RFC4328", "RFC3471", "RFC4872"]}
+{"id": "R19-3", "length": 5, "method": "vector", "path": ["RFC3474", "RFC7139", "RFC4328", "RFC3471", "RFC8131"]}
+{"id": "R19-3", "length": 5, "method": "graph", "path": ["RFC3474", "RFC7096", "RFC4328", "RFC3471", "RFC4872"]}
+{"id": "R19-3", "length": 5, "method": "graph_embedding", "path": ["RFC7892", "RFC7139", "RFC4328", "RFC3471", "RFC4872"]}
+{"id": "R19-3", "length": 10, "method": "sql", "path": ["RFC7892", "RFC7139", "RFC4328", "RFC3471", "RFC4872", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045"]}
+{"id": "R19-3", "length": 10, "method": "vector", "path": ["RFC3474", "RFC7139", "RFC4328", "RFC3471", "RFC8131", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045"]}
+{"id": "R19-3", "length": 10, "method": "graph", "path": ["RFC3474", "RFC7096", "RFC4328", "RFC3471", "RFC4872", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045"]}
+{"id": "R19-3", "length": 10, "method": "graph_embedding", "path": ["RFC7892", "RFC7139", "RFC4328", "RFC3471", "RFC4872", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045"]}
+{"id": "R19-3", "length": 15, "method": "sql", "path": ["RFC7892", "RFC7139", "RFC4328", "RFC3471", "RFC4872", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC3263"]}
+{"id": "R19-3", "length": 15, "method": "vector", "path": ["RFC3474", "RFC7139", "RFC4328", "RFC3471", "RFC8131", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC3263"]}
+{"id": "R19-3", "length": 15, "method": "graph", "path": ["RFC3474", "RFC7096", "RFC4328", "RFC3471", "RFC4872", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC3263"]}
+{"id": "R19-3", "length": 15, "method": "graph_embedding", "path": ["RFC7892", "RFC7139", "RFC4328", "RFC3471", "RFC4872", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782", "RFC8553", "RFC3263"]}
+{"id": "R19-4", "length": 5, "method": "sql", "path": ["RFC4550", "RFC5550", "RFC4469", "RFC3501", "RFC6186"]}
+{"id": "R19-4", "length": 5, "method": "vector", "path": ["RFC4550", "RFC5550", "RFC8508", "RFC9051", "RFC6186"]}
+{"id": "R19-4", "length": 5, "method": "graph", "path": ["RFC4550", "RFC5550", "RFC4469", "RFC3501", "RFC6186"]}
+{"id": "R19-4", "length": 5, "method": "graph_embedding", "path": ["RFC4550", "RFC5550", "RFC4469", "RFC3501", "RFC9051"]}
+{"id": "R19-4", "length": 10, "method": "sql", "path": ["RFC4550", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R19-4", "length": 10, "method": "vector", "path": ["RFC4550", "RFC5550", "RFC8508", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R19-4", "length": 10, "method": "graph", "path": ["RFC4550", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R19-4", "length": 10, "method": "graph_embedding", "path": ["RFC4550", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R19-4", "length": 15, "method": "sql", "path": ["RFC4550", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R19-4", "length": 15, "method": "vector", "path": ["RFC4550", "RFC5550", "RFC8508", "RFC9051", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC1883", "RFC3697", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R19-4", "length": 15, "method": "graph", "path": ["RFC4550", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R19-4", "length": 15, "method": "graph_embedding", "path": ["RFC4550", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R20-1", "length": 5, "method": "sql", "path": ["RFC5162", "RFC7162", "RFC4551", "RFC3501", "RFC6186"]}
+{"id": "R20-1", "length": 5, "method": "vector", "path": ["RFC5162", "RFC7162", "RFC7162", "RFC9051", "RFC6186"]}
+{"id": "R20-1", "length": 5, "method": "graph", "path": ["RFC5162", "RFC7162", "RFC4551", "RFC3501", "RFC6186"]}
+{"id": "R20-1", "length": 5, "method": "graph_embedding", "path": ["RFC5162", "RFC7162", "RFC4551", "RFC3501", "RFC9051"]}
+{"id": "R20-1", "length": 10, "method": "sql", "path": ["RFC5162", "RFC7162", "RFC4551", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R20-1", "length": 10, "method": "vector", "path": ["RFC5162", "RFC7162", "RFC7162", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R20-1", "length": 10, "method": "graph", "path": ["RFC5162", "RFC7162", "RFC4551", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R20-1", "length": 10, "method": "graph_embedding", "path": ["RFC5162", "RFC7162", "RFC4551", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045"]}
+{"id": "R20-1", "length": 15, "method": "sql", "path": ["RFC5162", "RFC7162", "RFC4551", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R20-1", "length": 15, "method": "vector", "path": ["RFC5162", "RFC7162", "RFC7162", "RFC9051", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC1883", "RFC3697", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R20-1", "length": 15, "method": "graph", "path": ["RFC5162", "RFC7162", "RFC4551", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R20-1", "length": 15, "method": "graph_embedding", "path": ["RFC5162", "RFC7162", "RFC4551", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780", "RFC3473"]}
+{"id": "R20-2", "length": 5, "method": "sql", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC3265", "RFC2543"]}
+{"id": "R20-2", "length": 5, "method": "vector", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC6665", "RFC2543"]}
+{"id": "R20-2", "length": 5, "method": "graph", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC3265", "RFC2543"]}
+{"id": "R20-2", "length": 5, "method": "graph_embedding", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC3265", "RFC2543"]}
+{"id": "R20-2", "length": 10, "method": "sql", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780"]}
+{"id": "R20-2", "length": 10, "method": "vector", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC6665", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780"]}
+{"id": "R20-2", "length": 10, "method": "graph", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780"]}
+{"id": "R20-2", "length": 10, "method": "graph_embedding", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780"]}
+{"id": "R20-2", "length": 15, "method": "sql", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780"]}
+{"id": "R20-2", "length": 15, "method": "vector", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC6665", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC1883", "RFC3697", "RFC2205", "RFC6780"]}
+{"id": "R20-2", "length": 15, "method": "graph", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780"]}
+{"id": "R20-2", "length": 15, "method": "graph_embedding", "path": ["RFC3968", "RFC3427", "RFC5727", "RFC3265", "RFC2543", "RFC3263", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205", "RFC6780"]}
+{"id": "R20-3", "length": 5, "method": "sql", "path": ["RFC5593", "RFC5092", "RFC4467", "RFC5550", "RFC4469"]}
+{"id": "R20-3", "length": 5, "method": "vector", "path": ["RFC5593", "RFC2192", "RFC4467", "RFC5550", "RFC8508"]}
+{"id": "R20-3", "length": 5, "method": "graph", "path": ["RFC5593", "RFC5092", "RFC4467", "RFC5550", "RFC4469"]}
+{"id": "R20-3", "length": 5, "method": "graph_embedding", "path": ["RFC5593", "RFC5092", "RFC4467", "RFC5550", "RFC4469"]}
+{"id": "R20-3", "length": 10, "method": "sql", "path": ["RFC5593", "RFC5092", "RFC4467", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335"]}
+{"id": "R20-3", "length": 10, "method": "vector", "path": ["RFC5593", "RFC2192", "RFC4467", "RFC5550", "RFC8508", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335"]}
+{"id": "R20-3", "length": 10, "method": "graph", "path": ["RFC5593", "RFC5092", "RFC4467", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335"]}
+{"id": "R20-3", "length": 10, "method": "graph_embedding", "path": ["RFC5593", "RFC5092", "RFC4467", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335"]}
+{"id": "R20-3", "length": 15, "method": "sql", "path": ["RFC5593", "RFC5092", "RFC4467", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205"]}
+{"id": "R20-3", "length": 15, "method": "vector", "path": ["RFC5593", "RFC2192", "RFC4467", "RFC5550", "RFC8508", "RFC9051", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC1883", "RFC3697", "RFC2205"]}
+{"id": "R20-3", "length": 15, "method": "graph", "path": ["RFC5593", "RFC5092", "RFC4467", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205"]}
+{"id": "R20-3", "length": 15, "method": "graph_embedding", "path": ["RFC5593", "RFC5092", "RFC4467", "RFC5550", "RFC4469", "RFC3501", "RFC6186", "RFC8553", "RFC2782", "RFC6335", "RFC2780", "RFC7045", "RFC2460", "RFC6437", "RFC2205"]}
+{"id": "R20-4", "length": 5, "method": "sql", "path": ["RFC5787", "RFC6827", "RFC5786", "RFC3630", "RFC4203"]}
+{"id": "R20-4", "length": 5, "method": "vector", "path": ["RFC5787", "RFC5787", "RFC5786", "RFC3630", "RFC7138"]}
+{"id": "R20-4", "length": 5, "method": "graph", "path": ["RFC5787", "RFC6827", "RFC5786", "RFC3630", "RFC4203"]}
+{"id": "R20-4", "length": 5, "method": "graph_embedding", "path": ["RFC5787", "RFC6827", "RFC5786", "RFC3630", "RFC4203"]}
+{"id": "R20-4", "length": 10, "method": "sql", "path": ["RFC5787", "RFC6827", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437"]}
+{"id": "R20-4", "length": 10, "method": "vector", "path": ["RFC5787", "RFC5787", "RFC5786", "RFC3630", "RFC7138", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC3697"]}
+{"id": "R20-4", "length": 10, "method": "graph", "path": ["RFC5787", "RFC6827", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437"]}
+{"id": "R20-4", "length": 10, "method": "graph_embedding", "path": ["RFC5787", "RFC6827", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437"]}
+{"id": "R20-4", "length": 15, "method": "sql", "path": ["RFC5787", "RFC6827", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782"]}
+{"id": "R20-4", "length": 15, "method": "vector", "path": ["RFC5787", "RFC5787", "RFC5786", "RFC3630", "RFC7138", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC3697", "RFC1883", "RFC7045", "RFC2780", "RFC6335", "RFC2782"]}
+{"id": "R20-4", "length": 15, "method": "graph", "path": ["RFC5787", "RFC6827", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782"]}
+{"id": "R20-4", "length": 15, "method": "graph_embedding", "path": ["RFC5787", "RFC6827", "RFC5786", "RFC3630", "RFC4203", "RFC6002", "RFC3473", "RFC6780", "RFC2205", "RFC6437", "RFC2460", "RFC7045", "RFC2780", "RFC6335", "RFC2782"]}

@@ -1,0 +1,70 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exp14 • Debian paket yolları</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142936;background:#f2f5f7;font:15px/1.55 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:36px 22px}
+h1{font-size:clamp(26px,4vw,43px);letter-spacing:-1.4px;margin:3px 0}h2{font-size:20px;margin:0 0 12px}p{margin:6px 0;color:#435d6a}
+small{color:#3d6271;font-weight:650;letter-spacing:.12em}.row,.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.controls{justify-content:space-between}
+section,.tile{background:white;border:1px solid #d8e2e6;padding:20px;border-radius:12px;margin:16px 0}.tile{flex:1;min-width:150px;margin:8px 0;border-top:4px solid var(--c)}
+b{font-variant-numeric:tabular-nums}.tile strong{display:block;font-size:29px;letter-spacing:-1px}select{border:1px solid #c2d2d8;border-radius:7px;padding:8px;background:white;color:inherit;font:inherit;max-width:100%}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:9px;border-bottom:1px solid #e0e9ec}th{font-size:13px;color:#3e5e6c}td:first-child,th:first-child{text-align:left}
+tr:hover{background:#f1f6f8}.chart{display:flex;gap:20px;margin:18px 0;min-width:max-content}.cluster{flex:1;min-width:192px}
+.line{display:flex;align-items:center;gap:9px;height:31px}.bar{height:13px;min-width:0;border-radius:2px}.label{font-size:13px}
+.chip{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}details{margin-top:15px}summary{cursor:pointer;font-weight:650}
+@media print{body{background:white}main{padding:0}.scroll{overflow:visible}section{break-inside:avoid}td,th{font-size:11px;padding:4px}.cluster{min-width:125px}}
+</style>
+<main>
+<small>EXP14 &nbsp; / &nbsp; DEBIAN BOOKWORM</small>
+<h1>Bağlantı sayısı arttıkça ne değişti?</h1>
+<p>60 İngilizce soru · 4 araç seti · 240 bağımsız oturum · Claude Haiku 5.5</p>
+<p>Doğru yanıt için iki paket, en kısa yönlü yol ve her bağlantının kaynak alanı doğrulandı. Pilot hariç.</p>
+<div id="tiles" class="row" style="margin-top:18px"></div>
+<section>
+<div class="controls"><h2>Her grupta 15 soru</h2><select id="measure" aria-label="Ölçü"></select></div>
+<div class="scroll"><div id="chart" class="chart"></div></div><p id="caption"></p>
+</section>
+<section><div class="controls"><h2>Sonuçlar ve maliyet</h2>
+<select id="bucket" aria-label="Bağlantı sayısı"></select></div>
+<div id="grid" class="scroll"></div>
+<p>Girdi ve çıktı ortalamaları token cinsindendir. Başarı başına maliyete başarısız denemeler dahil. Başarı yoksa değer hesaplanmaz.</p>
+<details><summary>Aynı soruları mı bildiler?</summary><div id="matrix" class="scroll"></div><p>✓ doğru, × yanlış veya eksik. Soru kimlikleri değerlendirme tablosuna karşılık gelir.</p></details>
+</section>
+<section><h2>Sonuçları nasıl okumalı?</h2>
+<p>Dört yöntem aynı en kısa yol algoritmasını kullandı. SQL ham kayıtlara, Vector metin vektörlerine ve metadataya, Graph düğüm metinlerine ve yönlü komşulara erişti.</p>
+<p>Graph Embedding yapısal benzerlikle aynı uzaklıktaki düğümlerin sırasını değiştirdi. Uç paketler sabitken bunun etkisi incelenen düğüm sayısında görülebilir.</p>
+<p>60 sorunun 54’ünde en kısa yol için isteğe bağlı Suggests bağlantısı gerekti. Grupların konuları farklı ve ortak paketler var. Tek bir adım sayısında yalnızca üç soru bulunuyor.</p>
+<p>Süre sekiz eşzamanlı oturum altında ölçüldü. Model çağrıları ve yerel arama dahil, indeks oluşturma hariç.</p></section></main>
+<script>
+const data=/*ROWS*/null;
+const el=id=>document.getElementById(id), colors=['#2459ac','#007965','#b75914','#8240a7'], names=['SQL','Vector','Graph','Graph Embedding'];
+const fmt=(n,d=1)=>n===''?'—':Number(n).toLocaleString('tr-TR',{maximumFractionDigits:d});
+const methods=data.overall.map(x=>x.method);
+const label=i=>'<span class="chip" style="background:'+colors[i]+'"></span>'+names[i];
+const metrics=[
+['accuracy_pct','Doğruluk (%)','Daha yüksek değer daha fazla doğru yanıt demek.'],
+['avg_ms','Ortalama süre (sn)','Model ve yerel araçların toplam süresi.',.001],
+['avg_retrieval_ms','Yerel arama (ms)','Metin araması ve yol bulma süresi.'],
+['avg_input','Girdi / soru','Her turdaki girdi dahil.'],['avg_output','Çıktı / soru','Tüm yanıt tokenları dahil.'],
+['input_per_success','Girdi / başarı','Tüm girdiler doğru yanıt sayısına bölündü.'],['output_per_success','Çıktı / başarı','Tüm çıktılar doğru yanıt sayısına bölündü.'],
+['avg_control_expanded','İncelenen düğüm / sabit uçlar','Ayrı çevrimdışı kontrol. Aynı iki paket verildiğinde komşuları okunan düğümler.'],
+['avg_searches','Metin sorgusu / soru','Vector için E5 çağrıları, diğer yöntemler için sözcük aramaları.']];
+el('tiles').innerHTML=data.overall.map((r,i)=>'<div class="tile" style="--c:'+colors[i]+'"><b>'+names[i]+'</b><strong>%'+fmt(r.accuracy_pct)+'</strong>'+r.correct+' / 60 doğru · '+fmt(r.avg_ms/1000,2)+' sn</div>').join('');
+el('measure').innerHTML=metrics.map((m,i)=>'<option value="'+i+'">'+m[1]+'</option>').join('');
+const groups=[...new Set(data.groups.map(r=>r.hop_group))];
+el('bucket').innerHTML=['1–20',...groups,...Array.from({length:20},(_,i)=>String(i+1))].map(x=>'<option value="'+x+'">'+x+' hop</option>').join('');
+function chart(){
+ const [key,title,desc,scale=1]=metrics[+el('measure').value];
+ const max=key==='accuracy_pct'?100:Math.max(1,...data.groups.map(r=>+r[key]));
+ el('caption').textContent=desc;
+ el('chart').innerHTML=groups.map(g=>'<div class="cluster"><b>'+g+' hop</b>'+data.groups.filter(r=>r.hop_group===g).map((r,i)=>'<div class="line" title="'+names[i]+'"><div style="flex:1"><div class="bar" style="background:'+colors[i]+';width:'+100*r[key]/max+'%"></div></div><span class="label">'+(r[key]===''?'—':fmt(r[key]*scale,2))+'</span></div>').join('')+'</div>').join('');
+}
+function table(head,rows){return '<table><thead><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function update(){
+ const g=el('bucket').value;
+ const rows=[...data.overall,...data.groups,...data.by_hop].filter(x=>x.hop_group===g);
+ el('grid').innerHTML=table(['Yöntem','Doğru','Başarı','Sn','Girdi','Çıktı','Girdi / başarı','Çıktı / başarı'],rows.map((r,i)=>[label(i),r.correct+'/'+r.n,'%'+fmt(r.accuracy_pct,2),fmt(r.avg_ms/1000,2),...[r.avg_input,r.avg_output,r.input_per_success,r.output_per_success].map(x=>fmt(x,0))]));
+ const [lo,hi=lo]=g.split('–').map(Number), a=data.sessions.filter(r=>r.hops>=lo&&r.hops<=hi).sort((x,y)=>x.hops-y.hops);
+ el('matrix').innerHTML=table(['Soru','Hop',...names],[...new Set(a.map(x=>x.id))].map(id=>{const items=a.filter(x=>x.id===id);return [id,items[0].hops,...methods.map(m=>items.find(x=>x.method===m).correct==='1'?'✓':'×')]}));
+}
+el('measure').onchange=chart;el('bucket').onchange=update;chart();update();
+</script></html>

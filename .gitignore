@@ -1,0 +1,20 @@
+# Local credentials, API journals, data and build artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+*.sqlite*
+*.db
+*.pdf
+*.zip
+.cache/
+runs/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.codebase-memory/

@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "R01-1",
+    "hops": 1,
+    "en": [
+      "Cache behavior rules and cache-control header fields for HTTP"
+    ],
+    "tr": [
+      "HTTP için önbellek davranış kuralları ve önbellek denetimi başlık alanları"
+    ]
+  },
+  {
+    "id": "R01-2",
+    "hops": 1,
+    "en": [
+      "Textual conventions for MPLS management information"
+    ],
+    "tr": [
+      "MPLS yönetim bilgisi için metinsel sözleşmeler (TC)"
+    ]
+  },
+  {
+    "id": "R01-3",
+    "hops": 1,
+    "en": [
+      "Version 1 of a tunnel-based EAP method using TLS with TLV-based authentication data exchange"
+    ],
+    "tr": [
+      "TLS kullanan, TLV tabanlı kimlik doğrulama verisi alışverişi yapan, tünel tabanlı bir EAP yönteminin 1. sürümü"
+    ]
+  },
+  {
+    "id": "R01-4",
+    "hops": 1,
+    "en": [
+      "Network Time Protocol UDP checksum adjustment for hardware timestamping"
+    ],
+    "tr": [
+      "NTP sunucusu üzerinde donanım zaman damgası için UDP sağlama toplamı tamamlayıcı alanı"
+    ]
+  },
+  {
+    "id": "R02-1",
+    "hops": 2,
+    "en": [
+      "Procedure for registering RTP payload formats as audio, video or other media subtype names",
+      "SDP framework for restricting RTP stream payload format parameters using restriction identifiers"
+    ],
+    "tr": [
+      "RTP yük biçimlerinin ses, video veya diğer ortam alt tür adları olarak kaydedilmesi prosedürü",
+      "Kısıtlama tanımlayıcılarını kullanarak RTP akışı yük biçimi parametrelerini kısıtlayan SDP çerçevesi"
+    ]
+  },
+  {
+    "id": "R02-2",
+    "hops": 2,
+    "en": [
+      "Neighbor Discovery mechanism letting nodes register reachable IPv6 prefixes with routers",
+      "Neighbor discovery reachability services over RPL low-power routing networks"
+    ],
+    "tr": [
+      "Düğümlerin erişilebilir IPv6 öneklerini yönlendiricilere kaydetmesine olanak tanıyan Neighbor Discovery mekanizması",
+      "Düşük güçlü RPL yönlendirme ağlarında komşu keşfi ve erişilebilirlik hizmetleri"
+    ]
+  },
+  {
+    "id": "R02-3",
+    "hops": 2,
+    "en": [
+      "Mobile IPv6 local mobility management using hierarchical mobility anchor points",
+      "Local mobility management through hierarchical Mobile IPv6 anchors"
+    ],
+    "tr": [
+      "Hiyerarşik mobilite çapa noktaları kullanılarak yerel mobilite yönetimi için Mobile IPv6",
+      "Hiyerarşik Mobile IPv6 çapaları aracılığıyla yerel hareketlilik yönetimi"
+    ]
+  },
+  {
+    "id": "R02-4",
+    "hops": 2,
+    "en": [
+      "Two-part metric representation for OSPF multi-access networks",
+      "Link-state interior routing protocol specification, OSPF version 2"
+    ],
+    "tr": [
+      "Çok erişimli ağlar için OSPF iki parçalı metrik gösterimi",
+      "Bağlantı durumu tabanlı iç yönlendirme protokolü spesifikasyonu, OSPF sürüm 2"
+    ]
+  },
+  {
+    "id": "R03-1",
+    "hops": 3,
+    "en": [
+      "HTTP/1.1 message syntax, parsing, and connection management specification",
+      "HTTP/1.1 message syntax, parsing, and URI routing specification",
+      "HTTP/1.1 hypertext transfer protocol for World Wide Web communication"
+    ],
+    "tr": [
+      "HTTP/1.1 ileti sözdizimi, ayrıştırma ve bağlantı yönetimi spesifikasyonu",
+      "HTTP/1.1 mesaj sözdizimi, ayrıştırma ve URI yönlendirme spesifikasyonu",
+      "Dünya Geniş Ağı iletişimi için HTTP/1.1 hiper metin aktarım protokolü"
+    ]
+  },
+  {
+    "id": "R03-2",
+    "hops": 3,
+    "en": [
+      "Standard MIME type registration for MP4 media files and content-type recommendations",
+      "Media type parameters declaring codec and profile support for bucket content types",
+      "MIME type registrations for 3GPP multimedia files"
+    ],
+    "tr": [
+      "MP4 medya dosyaları için standart MIME türü kaydı ve içerik türü önerileri",
+      "Bucket içerik türleri için codec ve profil desteğini bildiren medya türü parametreleri (Media type parameters)",
+      "3GPP çoklu ortam dosyaları için MIME türü kayıtları"
+    ]
+  },
+  {
+    "id": "R03-3",
+    "hops": 3,
+    "en": [
+      "Revised review requirements for DNSSEC algorithms, DS hash types and NSEC3 parameters in IANA registries",
+      "Hashed authenticated denial of existence for DNSSEC zones",
+      "Time-to-live adjustment for aggressive DNSSEC NSEC and NSEC3 denial responses"
+    ],
+    "tr": [
+      "IANA kayıtlarında DNSSEC algoritmaları, DS karma türleri ve NSEC3 parametreleri için gözden geçirilmiş inceleme gereksinimleri",
+      "DNSSEC bölgeleri için hash'lenmiş kimliği doğrulanmış varlık reddi (NSEC3)",
+      "Agresif DNSSEC NSEC ve NSEC3 yokluk yanıtları için yaşam süresi (TTL) ayarlaması"
+    ]
+  },
+  {
+    "id": "R03-4",
+    "hops": 3,
+    "en": [
+      "Migration of experimental MIB definitions to standard MIB assignments with updated codes",
+      "Management Information Base objects for DS1 interface type monitoring and configuration",
+      "Management Information Base objects for monitoring digital T1 and E1 telephone-trunk interfaces via SNMP"
+    ],
+    "tr": [
+      "Deneysel MIB Tanımlarının Güncellenmiş Kodlarla Standart MIB Atamalarına Taşınması",
+      "DS1 Arayüz Türünün İzlenmesi ve Yapılandırılması için Yönetim Bilgi Tabanı Nesneleri",
+      "SNMP üzerinden dijital T1 ve E1 telefon hattı arayüzlerinin izlenmesine yönelik Yönetim Bilgi Tabanı nesneleri"
+    ]
+  },
+  {
+    "id": "R04-1",
+    "hops": 4,
+    "en": [
+      "Network Address Authority naming format for iSCSI node names in Fibre Channel and SAS environments",
+      "TCP-based transport protocol for iSCSI storage",
+      "IPsec v3 security requirements for block storage protocols over IP",
+      "IPsec and IKE securing block storage protocols"
+    ],
+    "tr": [
+      "Fibre Channel ve SAS ortamlarında iSCSI düğüm adları için Network Address Authority adlandırma biçimi",
+      "iSCSI depolama için TCP üzerinde çalışan taşıma protokolü",
+      "Blok depolama protokolleri over IP için IPsec v3 güvenlik gereksinimleri",
+      "IPsec ve IKE ile blok depolama protokollerinin güvenliği"
+    ]
+  },
+  {
+    "id": "R04-2",
+    "hops": 4,
+    "en": [
+      "Framework for transitioning RFC canonical format to XML",
+      "Publication formats and versions of the RFC Series in XML and rendered outputs",
+      "Version three model defining policy definition and implementation roles for the RFC Series",
+      "Three-function RFC Editor model for the RFC Series"
+    ],
+    "tr": [
+      "RFC belgelerinin düz metinden XML'e geçiş çerçevesi, xml2rfc sürüm 3",
+      "RFC Serisinin XML ve işlenmiş çıktılarda yayın formatları ve sürümleri",
+      "RFC Serisi için politika tanımı ve uygulama rollerini tanımlayan üçüncü sürüm model",
+      "RFC Serisi için üç işlevli RFC Editor modeli"
+    ]
+  },
+  {
+    "id": "R04-3",
+    "hops": 4,
+    "en": [
+      "Caching of DNS resolution failures to reduce repeated queries to authoritative name servers",
+      "Protocol changes for signed zones and DNSSEC serving and resolving with data integrity",
+      "Implementation clarifications and errata for DNSSEC specifications",
+      "Retiring DNSSEC Lookaside Validation mechanism and reclassifying related specifications to historic status"
+    ],
+    "tr": [
+      "Yetkili ad sunucularına tekrarlanan sorguları azaltmak için DNS çözümleme hatalarının önbelleğe alınması",
+      "İmzalı bölgeler için protokol değişiklikleri ve veri bütünlüğü ile DNSSEC sunma ve çözümleme",
+      "DNSSEC spesifikasyonları için uygulama açıklamaları ve hata düzeltmeleri",
+      "DNSSEC Lookaside Validation mekanizmasının kaldırılması ve ilgili spesifikasyonların tarihsel statüye alınması"
+    ]
+  },
+  {
+    "id": "R04-4",
+    "hops": 4,
+    "en": [
+      "Avoiding BGP route refresh after RPKI data changes by retaining routes dropped during origin validation",
+      "BGP origin validation with RPKI validation state clarifications",
+      "BGP origin AS validation of prefix announcements",
+      "Applying RPKI origin validation to routes advertised to BGP neighbors using effective origin AS"
+    ],
+    "tr": [
+      "Kaynak doğrulaması sırasında düşürülen rotaları saklayarak RPKI verileri değiştikten sonra BGP rota yenilemesinden kaçınma",
+      "RPKI doğrulama durumu açıklamalarıyla BGP kökeni doğrulaması (BGP origin validation)",
+      "Önek duyurularının BGP origin AS doğrulaması",
+      "Etkin köken AS kullanılarak BGP komşularına duyurulan rotalara RPKI köken doğrulamasının uygulanması"
+    ]
+  },
+  {
+    "id": "R05-1",
+    "hops": 5,
+    "en": [
+      "Common architecture, terminology, and shared semantics of the HTTP protocol",
+      "HTTP/1.1 message syntax, parsing, and URI routing specification",
+      "Path prefix for well-known locations in URI schemes",
+      "Guidelines and registration procedures for Uniform Resource Identifier schemes",
+      "Procedures for defining and registering new URI schemes"
+    ],
+    "tr": [
+      "HTTP protokolünün ortak mimarisi, terminolojisi ve paylaşılan anlambilimi",
+      "HTTP/1.1 mesaj sözdizimi, ayrıştırma ve URI yönlendirme spesifikasyonu",
+      "URI şemalarında well-known konumlar için yol öneki (path prefix)",
+      "Uniform Resource Identifier (URI) şemaları için kılavuzlar ve kayıt prosedürleri",
+      "Yeni URI şemalarının tanımlanması ve kaydı için yönergeler ve prosedürler"
+    ]
+  },
+  {
+    "id": "R05-2",
+    "hops": 5,
+    "en": [
+      "Nominating committee disclosure of willing nominee lists",
+      "Selection, confirmation, and recall process for IAB, IESG, and IAOC nominating committees",
+      "IAB, IESG and IETF Trust nominating and recall committee selection process",
+      "Criteria for IETF Nominating Committee volunteer eligibility based on in-person meeting attendance",
+      "Experimental procedure for qualifying IETF Nominating Committee volunteers and recall petition signatories"
+    ],
+    "tr": [
+      "Aday gösterme komitesi istekli aday listelerinin açıklanması",
+      "IAB, IESG ve IAOC aday gösterme komiteleri için seçim, onaylama ve geri çağırma süreci",
+      "IAB, IESG ve IETF Trust için aday gösterme ve geri çağırma komitesi seçim süreci",
+      "IETF Nominating Committee gönüllü uygunluk kriterleri, yüz yüze toplantıya katılım temelinde",
+      "IETF Nominasyon Komitesi gönüllülerinin ve geri çağırma dilekçesi imzacılarının niteliklendirilmesine yönelik deneysel prosedür"
+    ]
+  },
+  {
+    "id": "R05-3",
+    "hops": 5,
+    "en": [
+      "Larger nonce values in OCSP Nonce extension for certificate status request binding",
+      "Online certificate status checking protocol for PKIX digital certificates",
+      "Updated ASN.1 modules for PKIX certificates using the 2002 syntax",
+      "Updated syntax and HTTP transport for Certificate Management Protocol version 2 certificate enrollment",
+      "HTTP transport binding for Certificate Management Protocol CMP"
+    ],
+    "tr": [
+      "Sertifika durum isteğini bağlamak için OCSP Nonce uzantısında daha büyük nonce değerleri",
+      "PKIX dijital sertifikaları için çevrimiçi sertifika durum denetimi protokolü",
+      "PKIX sertifikaları için 2002 sözdizimli güncellenmiş ASN.1 modülleri",
+      "Certificate Management Protocol v2 sertifika kaydı için güncellenmiş sözdizimi ve HTTP taşıma katmanı",
+      "Certificate Management Protocol CMP için HTTP taşıma bağlaması"
+    ]
+  },
+  {
+    "id": "R05-4",
+    "hops": 5,
+    "en": [
+      "X.509 certificate profile and extended key usage for SEND router authorization",
+      "Cryptographic security mechanisms for IPv6 Neighbor Discovery Protocol without using IPsec",
+      "Security risks of IPv6 fragmentation in Neighbor Discovery and SEND",
+      "Neighbor discovery protocol for IPv6 link-layer address and router discovery",
+      "Relaxing neighbor unreachability timeout when no alternative neighbors exist"
+    ],
+    "tr": [
+      "SEND yönlendirici yetkilendirmesi için X.509 sertifika profili ve genişletilmiş anahtar kullanımı (X.509 certificate profile)",
+      "IPsec kullanılmadan IPv6 Neighbor Discovery Protocol için kriptografik güvenlik mekanizmaları",
+      "Neighbor Discovery ve SEND'de IPv6 parçalama güvenlik riskleri",
+      "IPv6 bağlantı katmanı adresi ve yönlendirici keşfi için komşu keşif protokolü",
+      "Alternatif komşu bulunmadığında komşu erişilemezlik zaman aşımının gevşetilmesi"
+    ]
+  },
+  {
+    "id": "R06-1",
+    "hops": 6,
+    "en": [
+      "Transport Layer Security protection for HTTP connections over the internet",
+      "HTTP/1.1 message syntax, parsing, and URI routing specification",
+      "HTTP/1.1 message syntax, parsing, and connection management specification",
+      "Security risks of client data sent before an HTTP/1.1 protocol upgrade is confirmed",
+      "Tunneling UDP traffic through HTTP servers acting as proxies, analogous to HTTP CONNECT for TCP",
+      "Tunneling arbitrary IP packets through an HTTP server acting as an IP proxy"
+    ],
+    "tr": [
+      "İnternet üzerinden HTTP bağlantıları için Taşıma Katmanı Güvenliği koruması",
+      "HTTP/1.1 mesaj sözdizimi, ayrıştırma ve URI yönlendirme spesifikasyonu",
+      "HTTP/1.1 ileti sözdizimi, ayrıştırma ve bağlantı yönetimi spesifikasyonu",
+      "HTTP/1.1 protokol yükseltmesi onaylanmadan önce istemci verisinin gönderilmesinin güvenlik riskleri",
+      "HTTP CONNECT'in TCP için yaptığına benzer şekilde, proxy olarak çalışan HTTP sunucuları üzerinden UDP trafiğinin tünellenmesi",
+      "IP proxy olarak görev yapan bir HTTP sunucusu üzerinden keyfi IP paketlerinin tünellenmesi"
+    ]
+  },
+  {
+    "id": "R06-2",
+    "hops": 6,
+    "en": [
+      "Correction of the C-flag bit position in Extended Address Registration Option",
+      "Cryptographic identifier based address protection against address theft in low-power lossy network neighbor discovery",
+      "6LoWPAN neighbor discovery registration enhancements for IPv6 routing",
+      "Neighbor Discovery adaptation for 6LoWPAN low-power wireless networks",
+      "IPv6 packet transmission over IEEE 802.15.4 frames with header compression",
+      "End-to-end recovery of selectively lost fragments over route-over mesh networks with congestion control"
+    ],
+    "tr": [
+      "Extended Address Registration Option içindeki C-bayrağı bit konumunun düzeltilmesi",
+      "Düşük güçlü kayıplı ağ komşu keşfinde adres hırsızlığına karşı kriptografik tanımlayıcı tabanlı adres koruması",
+      "IPv6 yönlendirmesi için 6LoWPAN komşu keşfi kayıt iyileştirmeleri",
+      "Düşük güçlü kablosuz ağlar için 6LoWPAN'a uyarlanmış Neighbor Discovery",
+      "Başlık sıkıştırmalı IEEE 802.15.4 çerçeveleri üzerinden IPv6 paket iletimi",
+      "Tıkanıklık kontrollü rota üzeri ağ örgülerinde seçici olarak kaybolan parçaların uçtan uca kurtarılması"
+    ]
+  },
+  {
+    "id": "R06-3",
+    "hops": 6,
+    "en": [
+      "Secure datagram communications over DCCP congestion-controlled transport",
+      "Retiring obsolete TLS 1.0 and TLS 1.1 transport security versions",
+      "Encapsulating SCTP packets within Datagram Transport Layer Security for transport without explicit IP addressing",
+      "Datagram packetization layer path MTU discovery for detecting packet black holes and probing path capacity",
+      "Reliable multi-stream transport protocol for signaling messages over IP networks",
+      "Immediate SACK signaling flag for Stream Control Transmission Protocol data chunks"
+    ],
+    "tr": [
+      "DCCP tıkanıklık kontrollü taşıma üzerinden güvenli datagram iletişimi",
+      "Eski TLS 1.0 ve TLS 1.1 taşıma güvenliği sürümlerinin kullanımdan kaldırılması",
+      "SCTP paketlerinin açık IP adresleme gerektirmeden taşınması için Datagram Transport Layer Security içinde kapsüllenmesi",
+      "Paket kara deliklerini tespit etmek ve yol kapasitesini yoklamak için datagram paketleme katmanı yol MTU keşfi",
+      "IP ağları üzerinde sinyalleşme mesajları için güvenilir çoklu akış taşıma protokolü",
+      "Stream Control Transmission Protocol veri parçaları için anlık SACK sinyalleme bayrağı"
+    ]
+  },
+  {
+    "id": "R06-4",
+    "hops": 6,
+    "en": [
+      "Connection Identifier construct enabling DTLS 1.2 security association selection despite address changes",
+      "Datagram Transport Layer Security version 1.2 protocol specification for datagram communications",
+      "Deprecating obsolete TLS 1.2 key exchange methods and static ECDH cipher suites",
+      "Current best-practice recommendations for securing TLS and DTLS deployments against known attacks",
+      "Transport Layer Security extension definitions for server name and fragment length",
+      "TLS extension for negotiating maximum protected record size"
+    ],
+    "tr": [
+      "Adres değişikliklerine rağmen DTLS 1.2 güvenlik ilişkisi seçimini sağlayan Bağlantı Tanımlayıcısı yapısı",
+      "Datagram iletişimleri için Datagram Taşıma Katmanı Güvenliği (DTLS) 1.2 protokol spesifikasyonu",
+      "TLS 1.2'deki Eski Anahtar Değişimi Yöntemlerinin ve Statik ECDH Şifre Paketlerinin Kullanımdan Kaldırılması",
+      "TLS ve DTLS dağıtımlarını bilinen saldırılara karşı güvenli kılmaya yönelik güncel en iyi uygulama önerileri",
+      "Sunucu adı ve parça uzunluğu için Taşıma Katmanı Güvenliği (TLS) uzantı tanımları",
+      "TLS'de azami korumalı kayıt boyutunun müzakeresi için TLS uzantısı"
+    ]
+  },
+  {
+    "id": "R07-1",
+    "hops": 7,
+    "en": [
+      "Bearer authentication and OAuth 2.0 with OpenID Connect delegated third-party SIP registration authorization",
+      "Application-layer signaling protocol for creating, modifying, and ending multimedia sessions",
+      "Retiring obsolete TLS 1.0 and TLS 1.1 transport security versions",
+      "LDAP authentication procedures and security mechanisms including StartTLS and SASL",
+      "Simplified directory query and retrieval protocol for X.500-style directory services, version 3",
+      "X.500 directory information models used by LDAP directory services",
+      "Discovering optional features in LDAP"
+    ],
+    "tr": [
+      "Üçüncü taraf SIP kayıt yetkilendirmesi için Bearer kimlik doğrulaması ve OpenID Connect ile OAuth 2.0",
+      "Çok ortamlı oturumların oluşturulması, değiştirilmesi ve sonlandırılması için uygulama katmanı sinyalizasyon protokolü",
+      "Eski TLS 1.0 ve TLS 1.1 taşıma güvenliği sürümlerinin kullanımdan kaldırılması",
+      "StartTLS ve SASL dahil LDAP kimlik doğrulama prosedürleri ve güvenlik mekanizmaları",
+      "X.500 tarzı dizin servisleri için basitleştirilmiş dizin sorgulama ve erişim protokolü, sürüm 3",
+      "LDAP dizin hizmetleri tarafından kullanılan X.500 dizin bilgi modelleri",
+      "LDAP içindeki isteğe bağlı özellikleri keşfetme mekanizması"
+    ]
+  },
+  {
+    "id": "R07-2",
+    "hops": 7,
+    "en": [
+      "Transport-independent calendar interoperability protocol for scheduling events, busy time, tasks and journals",
+      "Transport-independent protocol for scheduling interoperability between iCalendar systems",
+      "CalDAV calendar-auto-schedule feature for iCalendar scheduling operations",
+      "WebDAV extension for standardized calendar access, management and sharing using iCalendar",
+      "WebDAV MKCOL extension for typed collections with initial properties",
+      "WebDAV extensions to HTTP/1.1 for resource properties, collections, and locking",
+      "Distributed authoring methods, headers and locking extensions for HTTP/1.1"
+    ],
+    "tr": [
+      "Etkinlik, meşgul zaman, görev ve günlük planlaması için taşıma bağımsız takvim birlikte çalışabilirlik protokolü",
+      "iCalendar sistemleri arasında planlama birlikte çalışabilirliği için taşıma bağımsız protokol",
+      "iCalendar zamanlama işlemleri için CalDAV calendar-auto-schedule özelliği",
+      "iCalendar kullanarak takvim erişimi, yönetimi ve paylaşımı için standartlaştırılmış WebDAV uzantısı",
+      "WebDAV MKCOL uzantısı, başlangıç özellikleriyle türlendirilmiş koleksiyonlar",
+      "Kaynak özellikleri, koleksiyonlar ve kilitleme için HTTP/1.1 üzerine WebDAV uzantıları",
+      "HTTP/1.1 için dağıtık yazarlık yöntemleri, başlıkları ve kilitleme uzantıları"
+    ]
+  },
+  {
+    "id": "R07-3",
+    "hops": 7,
+    "en": [
+      "IS-IS advertisement mechanisms for discovering path computation servers",
+      "IGP flooding extension advertising PCEP security capability within PCE Discovery for OSPF and IS-IS",
+      "Protocol extensions enabling stateful control of path computation timing and sequencing between clients and elements",
+      "Updated IANA PCEP registration procedures permitting experimental codepoint sub-ranges",
+      "Communication protocol between Path Computation Clients and Path Computation Elements in MPLS and GMPLS",
+      "Securing the Path Computation Element Communication Protocol with Transport Layer Security transport",
+      "Additional TLS version selection and early data restrictions for secure PCEP transport"
+    ],
+    "tr": [
+      "Yol hesaplama sunucularını keşfetmek için IS-IS duyuru mekanizmaları",
+      "OSPF ve IS-IS için PCE Keşfi içinde PCEP güvenlik yeteneğini duyuran IGP flooding uzantısı",
+      "İstemciler ile elemanlar arasında yol hesaplama zamanlamasını ve sıralamasını durumlu (stateful) denetleyen protokol uzantıları",
+      "IANA PCEP kayıt prosedürlerinin güncellenmesi; deneysel kod noktası alt aralıklarına izin verilmesi",
+      "MPLS ve GMPLS'te Yol Hesaplama İstemcileri ile Yol Hesaplama Öğeleri arasındaki iletişim protokolü",
+      "Path Computation Element Communication Protocol'ün Transport Layer Security ile taşınarak güvenliğinin sağlanması",
+      "Güvenli PCEP taşıması için ek TLS sürümü seçimi ve erken veri (early data) kısıtlamaları"
+    ]
+  },
+  {
+    "id": "R07-4",
+    "hops": 7,
+    "en": [
+      "Publishing certificates and revocation lists in DNS records",
+      "DNSSEC DNSKEY algorithm implementation status applicability statement",
+      "Public key, delegation signer and signature resource records for DNS origin authentication",
+      "EDNS0 support requirement for DNS servers using DNSSEC and IPv6 A6 records",
+      "IPv6 address aggregation and renumbering support for domain name system",
+      "Delegation and operational plan for the IPv6 reverse mapping DNS zone",
+      "Socket API extensions enabling IPv6 application portability and address conversion"
+    ],
+    "tr": [
+      "DNS kayıtlarında sertifikaların ve iptal listelerinin yayımlanması",
+      "DNSSEC DNSKEY algoritma uygulama durumu için uygulanabilirlik beyanı",
+      "DNS kaynak kimlik doğrulaması için Public Key, Delegation Signer ve Signature kaynak kayıtları",
+      "DNSSEC ve IPv6 A6 kayıtlarını kullanan DNS sunucuları için EDNS0 destek gereksinimi",
+      "Alan adı sistemi için IPv6 adres toplama ve yeniden numaralandırma desteği",
+      "IPv6 ters eşleme DNS bölgesi için devir ve operasyonel plan",
+      "IPv6 uygulama taşınabilirliği ve adres dönüşümü sağlayan Socket API uzantıları"
+    ]
+  },
+  {
+    "id": "R08-1",
+    "hops": 8,
+    "en": [
+      "Method for providing customer virtual private networks over MPLS IP backbones",
+      "Provider-operated IP virtual private networks over an IP backbone",
+      "Renaming the MPLS label stack EXP field to a Traffic Class field",
+      "Fault detection for MPLS label switched path data planes",
+      "Internet host protocol requirements for communication layers, standards-track specification",
+      "Consolidated specification of core TCP transport protocol incorporating accumulated post-legacy changes",
+      "Selecting TCP Maximum Segment Size option value guidance",
+      "TCP MD5 signature option for securing BGP session integrity"
+    ],
+    "tr": [
+      "MPLS IP omurgaları üzerinden müşteri sanal özel ağlarının sağlanması yöntemi",
+      "Bir IP omurgası üzerinden sağlayıcı işletimli IP sanal özel ağları",
+      "MPLS etiket yığını EXP alanının Trafik Sınıfı (Traffic Class) alanı olarak yeniden adlandırılması",
+      "MPLS etiket anahtarlamalı yol veri düzlemleri için arıza tespiti",
+      "Standart Yolundaki Spesifikasyon: İnternet Sunucusu Protokolü Gereksinimleri, İletişim Katmanları",
+      "Eski sonrası birikmiş değişiklikleri içeren çekirdek TCP taşıma protokolünün birleştirilmiş spesifikasyonu",
+      "TCP Maximum Segment Size seçeneği değerinin seçimine ilişkin yönlendirme",
+      "BGP oturum bütünlüğünü güvence altına almak için TCP MD5 imza seçeneği"
+    ]
+  },
+  {
+    "id": "R08-2",
+    "hops": 8,
+    "en": [
+      "DNS resource record storing DHCP client identifiers to resolve domain name update conflicts",
+      "IANA allocation guidelines for ARP protocol name spaces and experimental values",
+      "Encapsulating IPv6, IPv4 and ARP packets over Fibre Channel networks",
+      "Default stable IPv6 interface identifier generation via SLAAC",
+      "IPv6 addressing model, address notation, and unicast, anycast, multicast address definitions",
+      "Generic flag bits in the IPv6 multicast addressing architecture",
+      "IPv6 multicast address allocation derived from delegated unicast prefixes",
+      "Method for automatically generating unique link-scoped IPv6 multicast addresses from interface identifiers"
+    ],
+    "tr": [
+      "Alan adı güncelleme çakışmalarını çözmek için DHCP istemci tanımlayıcılarını saklayan DNS kaynak kaydı",
+      "ARP protokolü isim alanları ve deneysel değerler için IANA tahsis yönergeleri",
+      "Kapsülleme IPv6, IPv4 ve ARP paketlerinin Fibre Channel ağları üzerinden iletilmesi",
+      "SLAAC ile kararlı IPv6 arayüz tanımlayıcısı oluşturma önerisi",
+      "IPv6 adresleme modeli, adres gösterimi ve tekil, anycast ve çoklu yayın adres tanımları",
+      "IPv6 çok noktaya yayın adresleme mimarisinde genel bayrak bitleri",
+      "Atanmış tekil yönlendirme önekinden türetilen IPv6 çok noktaya yayın adres tahsisi",
+      "Arayüz tanımlayıcılarından benzersiz bağlantı kapsamlı IPv6 çok noktaya yayın adreslerini otomatik olarak üretme yöntemi"
+    ]
+  },
+  {
+    "id": "R08-3",
+    "hops": 8,
+    "en": [
+      "Requirements specification for network-layer forwarding devices in Internet routers",
+      "Requirements for IPv4 router network-layer forwarding functionality",
+      "Formal retirement of ICMP Source Quench messages for transports",
+      "Internet host protocol requirements for communication layers, standards-track specification",
+      "Consolidated specification of core TCP transport protocol incorporating accumulated post-legacy changes",
+      "Selecting TCP Maximum Segment Size option value guidance",
+      "TCP MD5 signature option for securing BGP session integrity",
+      "TCP authentication option replacing the TCP MD5 signature option"
+    ],
+    "tr": [
+      "İnternet yönlendiricilerinde ağ katmanı iletim cihazları için gereksinim spesifikasyonu",
+      "IPv4 yönlendiricileri için ağ katmanı iletim işlevselliği gereksinimleri",
+      "Taşımalar için ICMP Source Quench mesajlarının resmi olarak kullanımdan kaldırılması",
+      "Standart Yolundaki Spesifikasyon: İnternet Sunucusu Protokolü Gereksinimleri, İletişim Katmanları",
+      "Eski sonrası birikmiş değişiklikleri içeren çekirdek TCP taşıma protokolünün birleştirilmiş spesifikasyonu",
+      "TCP Maximum Segment Size seçeneği değerinin seçimine ilişkin yönlendirme",
+      "BGP oturum bütünlüğünü güvence altına almak için TCP MD5 imza seçeneği",
+      "TCP MD5 imza seçeneğinin yerini alan TCP kimlik doğrulama seçeneği"
+    ]
+  },
+  {
+    "id": "R08-4",
+    "hops": 8,
+    "en": [
+      "Abuse Reporting Format extension for email authentication failure reports",
+      "Message-level failure reporting for domain-based email authentication and policy conformance",
+      "Domain-level message authentication, reporting, and conformance policy for email",
+      "DNS underscored node name specifications updated to registry",
+      "Remote management protocol for Sieve email filtering scripts",
+      "Updated TLS server identity verification for SMTP Submission, IMAP, POP, and ManageSieve",
+      "TLS-protected secure transport extension for mail transfer protocol",
+      "Service extension enabling transport-layer security for SMTP mail communication"
+    ],
+    "tr": [
+      "E-posta kimlik doğrulama hatası raporları için Abuse Reporting Format (ARF) uzantısı (Abuse Reporting Format extension)",
+      "Alan adı tabanlı e-posta kimlik doğrulaması ve politika uygunluğu için ileti düzeyinde hata raporlaması",
+      "E-posta için alan adı düzeyinde mesaj kimlik doğrulama, raporlama ve uyumluluk politikası",
+      "Kayıt defterine güncellenen DNS alt çizgili (underscored) düğüm adı spesifikasyonları",
+      "Sieve e-posta filtreleme betikleri için uzak yönetim protokolü",
+      "SMTP Submission, IMAP, POP ve ManageSieve için güncellenmiş TLS sunucu kimlik doğrulaması",
+      "Posta transfer protokolü (SMTP) için TLS ile korunan güvenli iletim uzantısı",
+      "SMTP posta iletişimi için taşıma katmanı güvenliğini (TLS) etkinleştiren servis uzantısı"
+    ]
+  },
+  {
+    "id": "R09-1",
+    "hops": 9,
+    "en": [
+      "Diagnostic tool for testing interface reachability using a proxy without requiring bidirectional connectivity",
+      "Multi-part ICMP messages carrying extension structures and objects",
+      "Control message formats for ICMPv6 in IPv6 networks",
+      "IANA parameter assignment guidance for IP, ICMP, UDP and TCP header fields",
+      "Management procedures for the service name and transport port registry",
+      "Reliable multi-stream transport protocol for signaling messages over IP networks",
+      "Datagram packetization layer path MTU discovery for detecting packet black holes and probing path capacity",
+      "Application guidelines for UDP transport with congestion control",
+      "Guidelines for applications using UDP to prevent congestion collapse and ensure fairness"
+    ],
+    "tr": [
+      "Çift yönlü bağlantı gerektirmeden, bir proxy kullanarak arayüz erişilebilirliğini test eden tanılama aracı",
+      "Uzantı yapıları ve nesneleri taşıyan çok parçalı ICMP mesajları",
+      "IPv6 ağları için ICMPv6 kontrol mesajı biçimleri",
+      "IP, ICMP, UDP ve TCP başlık alanları için IANA parametre atama kılavuzu",
+      "Hizmet adı ve taşıma portu kaydının yönetim prosedürleri",
+      "IP ağları üzerinde sinyalleşme mesajları için güvenilir çoklu akış taşıma protokolü",
+      "Paket kara deliklerini tespit etmek ve yol kapasitesini yoklamak için datagram paketleme katmanı yol MTU keşfi",
+      "UDP kullanımı için uygulama kılavuzu, tıkanıklık denetimi ve güvenilirlik",
+      "UDP kullanan uygulamalar için tıkanıklık çöküşünü önlemeye ve adaletliliği sağlamaya yönelik yönergeler"
+    ]
+  },
+  {
+    "id": "R09-2",
+    "hops": 9,
+    "en": [
+      "BGP-based advertisement of MPLS label bindings to address prefixes using the UPDATE message",
+      "Label mapping information transported within BGP-4 update messages",
+      "Entropy labels for MPLS load balancing across networks",
+      "RSVP extensions for establishing label-switched tunnel paths in MPLS networks",
+      "Route exclusion signaling extensions for RSVP-TE path setup",
+      "GMPLS extensions for multi-layer and multi-region network operation",
+      "Hierarchical aggregation of GMPLS traffic engineering label switched paths via forwarding adjacencies",
+      "Dynamically signaled hierarchical label switched path establishment procedures",
+      "RSVP-TE procedures and extensions enabling MPLS traffic engineering over unnumbered links"
+    ],
+    "tr": [
+      "UPDATE mesajını kullanarak MPLS etiket bağlarının adres önekleriyle BGP tabanlı duyurulması",
+      "BGP-4 güncelleme mesajları içinde taşınan etiket eşleme bilgisi",
+      "Ağlar arası MPLS yük dengelemesi için Entropy labels",
+      "MPLS ağlarında etiketli anahtarlamalı tünel yollarının kurulması için RSVP uzantıları",
+      "RSVP-TE yol kurulumu için rota dışlama sinyalleşme uzantıları",
+      "Çok katmanlı ve çok bölgeli ağ işletimi için GMPLS protokol uzantıları",
+      "İletim bitişikliklerine dayalı GMPLS trafik mühendisliği etiketli anahtarlamalı yollarının hiyerarşik toplulaştırılması",
+      "Dinamik olarak sinyallenen hiyerarşik etiket anahtarlamalı yol (LSP) kurulum prosedürleri",
+      "Adlandırılmamış bağlantılar üzerinden MPLS trafik mühendisliğini sağlayan RSVP-TE prosedürleri ve uzantıları"
+    ]
+  },
+  {
+    "id": "R09-3",
+    "hops": 9,
+    "en": [
+      "Kerberos 5 encryption and checksum mechanism framework with abstraction layer specifications",
+      "Phasing out triple-DES and RC4 encryption types in Kerberos authentication due to weakening cryptographic strength",
+      "Kerberos version 5 network authentication protocol specification and implementation guidance",
+      "DNS underscored node name specifications updated to registry",
+      "Service record lookup for locating email submission and access services",
+      "Post Office Protocol Version 3 for remote mailbox access",
+      "Extension announcement mechanism for optional POP3 commands and server behavior",
+      "SASL authentication mechanism profile for POP3 mail retrieval protocol",
+      "Optional AUTH command for POP3 authentication and protection negotiation"
+    ],
+    "tr": [
+      "Soyutlama katmanı spesifikasyonlarıyla Kerberos 5 şifreleme ve sağlama toplamı mekanizması çerçevesi",
+      "Kriptografik gücün zayıflaması nedeniyle Kerberos kimlik doğrulamasında triple-DES ve RC4 şifreleme türlerinin kademeli olarak kaldırılması",
+      "Kerberos sürüm 5 ağ kimlik doğrulama protokolü spesifikasyonu ve uygulama kılavuzu",
+      "Kayıt defterine güncellenen DNS alt çizgili (underscored) düğüm adı spesifikasyonları",
+      "E-posta gönderme ve erişim hizmetlerini bulmak için hizmet kaydı (SRV) sorgulaması",
+      "Uzak posta kutusu erişimi için Post Office Protocol Version 3",
+      "POP3 isteğe bağlı komutları ve sunucu davranışı için uzantı duyuru mekanizması",
+      "POP3 posta alma protokolü için SASL kimlik doğrulama mekanizması profili",
+      "POP3 kimlik doğrulama ve koruma müzakeresi için isteğe bağlı AUTH komutu"
+    ]
+  },
+  {
+    "id": "R09-4",
+    "hops": 9,
+    "en": [
+      "BFD-based connectivity verification for pseudowire control channels",
+      "Status signaling over associated channels for static pseudowires without control plane",
+      "Procedures for allocating and retiring special-purpose MPLS label values",
+      "Entropy labels for MPLS load balancing across networks",
+      "Label distribution procedures for MPLS label bindings between label switching routers",
+      "Label advertisement behavior for LDP forwarding equivalence classes",
+      "Mechanisms and TLVs for constraint-based LSP setup using label distribution",
+      "MPLS Working Group consensus selecting RSVP-TE as traffic engineering signaling protocol",
+      "IANA assignments for CR-LDP extensions supporting ASON optical network control plane signaling"
+    ],
+    "tr": [
+      "Pseudowire VCCV için BFD tabanlı bağlantı doğrulama",
+      "Kontrol düzlemi olmayan statik pseudowire'lar için ilişkili kanallar üzerinden durum sinyalizasyonu (Status signaling over associated channels)",
+      "Özel amaçlı MPLS etiket değerlerinin tahsisi ve emekliye ayrılması için prosedürler",
+      "Ağlar arası MPLS yük dengelemesi için Entropy labels",
+      "MPLS etiket bağlantıları için etiket anahtarlama yönlendiriciler arasında etiket dağıtım prosedürleri",
+      "LDP iletim eşdeğer sınıfları (FEC) için etiket duyuru davranışı",
+      "Etiket dağıtımı kullanarak kısıt tabanlı LSP kurulumu için mekanizmalar ve TLV'ler",
+      "MPLS Çalışma Grubu'nun trafik mühendisliği sinyalleme protokolü olarak RSVP-TE'yi seçmesine ilişkin fikir birliği",
+      "ASON optik ağ kontrol düzlemi sinyallemesini destekleyen CR-LDP uzantıları için IANA atamaları"
+    ]
+  },
+  {
+    "id": "R10-1",
+    "hops": 10,
+    "en": [
+      "Consolidated specification of core TCP transport protocol incorporating accumulated post-legacy changes",
+      "Internet host protocol requirements for communication layers, standards-track specification",
+      "Fault detection for MPLS label switched path data planes",
+      "Renaming the MPLS label stack EXP field to a Traffic Class field",
+      "Label stack encoding for labeled packet transmission over PPP and LAN links",
+      "Generic control channel for MPLS LSPs and sections using a reserved label",
+      "Consolidated IANA registry for Generic Associated Channel parameters",
+      "Linear protection switching for MPLS Transport Profile packet transport networks",
+      "Operator-aligned linear protection modes for MPLS-TP transport networks",
+      "Rules for control logic initialization and state transition lookup in MPLS-TP linear protection APS mode"
+    ],
+    "tr": [
+      "Eski sonrası birikmiş değişiklikleri içeren çekirdek TCP taşıma protokolünün birleştirilmiş spesifikasyonu",
+      "Standart Yolundaki Spesifikasyon: İnternet Sunucusu Protokolü Gereksinimleri, İletişim Katmanları",
+      "MPLS etiket anahtarlamalı yol veri düzlemleri için arıza tespiti",
+      "MPLS etiket yığını EXP alanının Trafik Sınıfı (Traffic Class) alanı olarak yeniden adlandırılması",
+      "PPP ve LAN bağlantılarında etiketli paket iletimi için etiket yığını kodlaması",
+      "Ayrılmış bir etiket kullanan MPLS LSP'leri ve bölümleri için genel kontrol kanalı",
+      "Generic Associated Channel parametreleri için birleştirilmiş IANA kaydı",
+      "MPLS Transport Profile paket taşıma ağları için doğrusal koruma anahtarlama (Linear protection switching for MPLS-TP)",
+      "MPLS-TP taşıma ağlarında operatörle uyumlu doğrusal koruma modları",
+      "MPLS-TP doğrusal koruma APS modunda denetim mantığının başlatılması ve durum geçişi aramasına ilişkin kurallar"
+    ]
+  },
+  {
+    "id": "R10-2",
+    "hops": 10,
+    "en": [
+      "Policies governing rights in IETF contributions",
+      "Process and stages for standardizing Internet protocols and procedures",
+      "Removal of the limit on Area Directors per IETF area",
+      "Best current practice guidelines for forming and operating IETF working groups",
+      "Replacing legacy FTP download references with HTTPS links in IETF materials",
+      "Secure Shell protocol architecture, notation, and algorithm naming conventions",
+      "Confidential post-key-exchange negotiation of supported protocol extensions between SSH clients and servers",
+      "Secure Shell transport layer protocol providing encryption, server authentication, and integrity",
+      "Modernized secure key exchange algorithms for SSH protocol connections",
+      "RSA-based key exchange for SSH transport layer"
+    ],
+    "tr": [
+      "IETF katkılarındaki haklara ilişkin politikalar",
+      "İnternet protokollerinin ve prosedürlerinin standartlaştırılması için süreç ve aşamalar",
+      "IETF alanı başına Alan Direktörü sayısındaki sınırın kaldırılması",
+      "IETF çalışma gruplarının oluşturulması ve işletilmesine ilişkin en iyi güncel uygulama yönergeleri",
+      "IETF materyallerinde eski FTP indirme referanslarının HTTPS bağlantılarıyla değiştirilmesi",
+      "Secure Shell protokol mimarisi, gösterim ve algoritma adlandırma kuralları",
+      "SSH istemcileri ile sunucuları arasında anahtar değişiminden sonra desteklenen protokol uzantılarının gizli biçimde müzakere edilmesi",
+      "Şifreleme, sunucu kimlik doğrulaması ve bütünlük sağlayan Secure Shell taşıma katmanı protokolü",
+      "SSH protokolü bağlantıları için modernleştirilmiş güvenli anahtar değişimi algoritmaları",
+      "SSH taşıma katmanı için RSA tabanlı anahtar değişimi"
+    ]
+  },
+  {
+    "id": "R10-3",
+    "hops": 10,
+    "en": [
+      "RSVP extensions enabling path-triggered receiver proxy reservations",
+      "Receiver-initiated RSVP reservation setup protocol for integrated services networks, version 1",
+      "Generalized RSVP ASSOCIATION object extensions for MPLS",
+      "RSVP-TE signaling extensions supporting Generalized MPLS for time, wavelength, and spatial switching",
+      "GMPLS switching type and channel set label for channel switching",
+      "OSPF routing protocol encodings supporting GMPLS control plane traffic engineering",
+      "OSPF version 2 extensions for intra-area traffic engineering",
+      "Advertising router local addresses in OSPF traffic engineering extensions",
+      "Routing extensions for ASON control plane using OSPFv2",
+      "OSPFv2 routing extensions for ASON optical network routing"
+    ],
+    "tr": [
+      "Yol tetiklemeli RSVP alıcı vekil rezervasyonları için RSVP uzantıları",
+      "Entegre servisler ağları için alıcı tarafından başlatılan RSVP rezervasyon kurulum protokolü, sürüm 1",
+      "MPLS için Generalized RSVP ASSOCIATION nesnesi genişletmeleri",
+      "Zaman, dalga boyu ve uzamsal anahtarlamayı destekleyen Genelleştirilmiş MPLS için RSVP-TE sinyalleme uzantıları",
+      "Kanal anahtarlaması için GMPLS anahtarlama türü ve kanal kümesi etiketi",
+      "GMPLS kontrol düzlemi trafik mühendisliği için OSPF yönlendirme protokolü kodlamaları",
+      "OSPF sürüm 2 alan içi trafik mühendisliği uzantıları",
+      "OSPF trafik mühendisliği uzantılarında yönlendirici yerel adreslerinin duyurulması",
+      "OSPFv2 ile ASON kontrol düzlemi için yönlendirme uzantıları",
+      "ASON optik ağ yönlendirmesi için OSPFv2 yönlendirme uzantıları"
+    ]
+  },
+  {
+    "id": "R10-4",
+    "hops": 10,
+    "en": [
+      "Revised asserted identity handling in SIP P-Asserted-Identity headers",
+      "SIP private extensions for asserting authenticated user identity inside trusted networks",
+      "Constraints for name-addr usage in SIP header fields",
+      "Application-layer signaling protocol for creating, modifying, and ending multimedia sessions",
+      "Retiring obsolete TLS 1.0 and TLS 1.1 transport security versions",
+      "TLS-based transport profile for RADIUS server trust",
+      "RADIUS/1.1 variant negotiating ALPN to eliminate MD5-based packet authentication",
+      "Network access server authentication and configuration exchange protocol for dial-in users",
+      "Formal naming of RADIUS attribute data types and registry",
+      "RADIUS attributes for Proxy Mobile IPv6 gateway and anchor authentication"
+    ],
+    "tr": [
+      "SIP P-Asserted-Identity başlıklarında gözden geçirilmiş iddia edilen kimlik işleme",
+      "Güvenilir ağlar içinde doğrulanmış kullanıcı kimliğini bildirmek için SIP özel uzantıları",
+      "SIP mesaj başlıklarında name-addr üretiminin kullanım kısıtlamaları",
+      "Çok ortamlı oturumların oluşturulması, değiştirilmesi ve sonlandırılması için uygulama katmanı sinyalizasyon protokolü",
+      "Eski TLS 1.0 ve TLS 1.1 taşıma güvenliği sürümlerinin kullanımdan kaldırılması",
+      "RADIUS sunucu güveni için TLS tabanlı taşıma profili",
+      "ALPN müzakere eden, MD5 tabanlı paket kimlik doğrulamasını ortadan kaldıran RADIUS/1.1 varyantı",
+      "Dial-in kullanıcıları için ağ erişim sunucusu kimlik doğrulama ve yapılandırma değişim protokolü",
+      "RADIUS öznitelik veri türlerinin resmi adlandırılması ve IANA kaydı",
+      "Proxy Mobile IPv6 ağ geçidi ve çapa (anchor) kimlik doğrulaması için RADIUS öznitelikleri (RADIUS attributes)"
+    ]
+  },
+  {
+    "id": "R11-1",
+    "hops": 11,
+    "en": [
+      "Transfer of RFC Series responsibility from the RFC Editor to the RFC Series Working Group and Approval Board",
+      "Process and stages for standardizing Internet protocols and procedures",
+      "Removal of the limit on Area Directors per IETF area",
+      "Best current practice guidelines for forming and operating IETF working groups",
+      "Replacing legacy FTP download references with HTTPS links in IETF materials",
+      "Secure Shell protocol architecture, notation, and algorithm naming conventions",
+      "Confidential post-key-exchange negotiation of supported protocol extensions between SSH clients and servers",
+      "Secure Shell transport layer protocol providing encryption, server authentication, and integrity",
+      "Modernized secure key exchange algorithms for SSH protocol connections",
+      "GSS-API based authentication and key agreement for SSH",
+      "GSS-API key exchange with SHA-2 and deprecated weak Diffie-Hellman groups"
+    ],
+    "tr": [
+      "RFC Serisi sorumluluğunun RFC Editor'dan RFC Serisi Çalışma Grubu ve Onay Kuruluna devredilmesi",
+      "İnternet protokollerinin ve prosedürlerinin standartlaştırılması için süreç ve aşamalar",
+      "IETF alanı başına Alan Direktörü sayısındaki sınırın kaldırılması",
+      "IETF çalışma gruplarının oluşturulması ve işletilmesine ilişkin en iyi güncel uygulama yönergeleri",
+      "IETF materyallerinde eski FTP indirme referanslarının HTTPS bağlantılarıyla değiştirilmesi",
+      "Secure Shell protokol mimarisi, gösterim ve algoritma adlandırma kuralları",
+      "SSH istemcileri ile sunucuları arasında anahtar değişiminden sonra desteklenen protokol uzantılarının gizli biçimde müzakere edilmesi",
+      "Şifreleme, sunucu kimlik doğrulaması ve bütünlük sağlayan Secure Shell taşıma katmanı protokolü",
+      "SSH protokolü bağlantıları için modernleştirilmiş güvenli anahtar değişimi algoritmaları",
+      "SSH için GSS-API tabanlı kimlik doğrulama ve anahtar anlaşması",
+      "SHA-2 ve kullanımdan kaldırılmış zayıf Diffie-Hellman grupları içeren GSS-API anahtar değişimi"
+    ]
+  },
+  {
+    "id": "R11-2",
+    "hops": 11,
+    "en": [
+      "ROHC compression profile for IP-only headers",
+      "Corrections and clarifications to ROHC framework and profiles for IP, UDP, RTP and ESP header compression",
+      "Negotiating robust header compression over the Point-to-Point Protocol for IP datagrams",
+      "PPP Internet Protocol Control Protocol for configuring IPv4 network-layer parameters over serial links",
+      "Point-to-Point Protocol initial configuration options for serial link negotiation",
+      "PPP encapsulation scheme and Link Control Protocol for multi-protocol datagram transport",
+      "Point-to-Point Protocol framework with encapsulation and extensible option negotiation for serial links",
+      "Additional Link Control Protocol features for PPP to configure and test data-link connections",
+      "Internationalization configuration option for PPP Link Control Protocol negotiation",
+      "Challenge-response PPP authentication using cryptographic hashing and a shared secret",
+      "Password and challenge-handshake methods for verifying peer identity on point-to-point connections"
+    ],
+    "tr": [
+      "Yalnızca IP başlıkları için ROHC sıkıştırma profili",
+      "IP, UDP, RTP ve ESP başlık sıkıştırması için ROHC çerçevesi ve profillerine yönelik düzeltme ve açıklamalar",
+      "IP datagramları için Noktadan Noktaya Protokol üzerinde sağlam başlık sıkıştırmasının müzakere edilmesi",
+      "PPP Internet Protocol Control Protocol, seri bağlantılar üzerinden IPv4 ağ katmanı parametrelerinin yapılandırılması",
+      "Noktadan Noktaya Protokolü Seri Bağlantı Müzakeresi için Başlangıç Yapılandırma Seçenekleri",
+      "Çok Protokollü Datagram Taşıma için PPP Kapsülleme Şeması ve Bağlantı Kontrol Protokolü",
+      "Seri bağlantılar için kapsülleme ve genişletilebilir seçenek müzakeresi içeren Noktadan Noktaya Protokol çerçevesi",
+      "Veri bağlantılarını yapılandırmak ve test etmek için PPP'ye yönelik ek Bağlantı Kontrol Protokolü özellikleri",
+      "PPP Link Control Protocol müzakeresi için uluslararasılaştırma yapılandırma seçeneği",
+      "Kriptografik özetleme ve paylaşılan sır kullanan, challenge-response PPP kimlik doğrulaması",
+      "Noktadan noktaya bağlantılarda eş kimliğini doğrulamaya yönelik parola ve challenge-handshake yöntemleri"
+    ]
+  },
+  {
+    "id": "R11-3",
+    "hops": 11,
+    "en": [
+      "Frame format and link-local address formation for IPv6 over Ethernet",
+      "Frame format and link-local address autoconfiguration for IPv6 over Ethernet",
+      "Default stable IPv6 interface identifier generation via SLAAC",
+      "IPv6 addressing model, address notation, and unicast, anycast, multicast address definitions",
+      "Scope definitions for IPv6 multicast addresses",
+      "Architecture, textual representation and usage of scoped IPv6 addresses across different scopes",
+      "Method for entering IPv6 scoped address zone identifiers in user interfaces",
+      "Specification of the file URI scheme syntax and practices",
+      "Uniform Resource Locator syntax and semantics for locating Internet resources",
+      "Generic syntax and reference resolution rules for Uniform Resource Identifiers on the Internet",
+      "Guidelines on URI scheme structure design and ownership of URI substructure"
+    ],
+    "tr": [
+      "Ethernet üzerinden IPv6 için çerçeve formatı ve bağlantı-yerel adres oluşturma",
+      "IPv6 over Ethernet için çerçeve formatı ve bağlantı-yerel adres otomatik yapılandırması",
+      "SLAAC ile kararlı IPv6 arayüz tanımlayıcısı oluşturma önerisi",
+      "IPv6 adresleme modeli, adres gösterimi ve tekil, anycast ve çoklu yayın adres tanımları",
+      "IPv6 çok noktaya yayın (multicast) adresleri için kapsam tanımları",
+      "Kapsamlı IPv6 adreslerinin farklı kapsamlarda mimarisi, metinsel gösterimi ve kullanımı",
+      "Kullanıcı arayüzlerinde IPv6 kapsamlı (scoped) adres bölge tanımlayıcılarının girilmesine yönelik yöntem",
+      "\"file\" URI şemasının sözdizimi ve yaygın kullanım tanımı",
+      "İnternet kaynaklarını konumlandırmaya yönelik Uniform Resource Locator sözdizimi ve anlambilimi",
+      "Internet üzerinde URI (Uniform Resource Identifier) için genel sözdizimi ve referans çözümleme kuralları",
+      "URI şema yapısı tasarımı ve URI alt yapısının sahipliğine ilişkin yönergeler"
+    ]
+  },
+  {
+    "id": "R11-4",
+    "hops": 11,
+    "en": [
+      "DNS NOTIFY opcode for prompt zone change notification to slave servers",
+      "Domain Name System client-server protocol specification and message format details",
+      "Five new experimental DNS resource record type definitions",
+      "DNS SRV records for locating AFS distributed file system services",
+      "DNS underscored node name specifications updated to registry",
+      "DNS resolution procedures for finding SIP server addresses, ports, and transports",
+      "Application-layer signaling protocol for creating and terminating multiparty sessions",
+      "SIP extension for subscribing to and receiving notifications of remote event occurrences",
+      "Governance procedure for SIP evolution within the RAI area",
+      "Process for architectural discipline governing future SIP protocol feature additions",
+      "IANA registry of Session Initiation Protocol header field parameters and parameter values"
+    ],
+    "tr": [
+      "Bölge değişikliklerini slave sunucularına hızlı bildirmek için DNS NOTIFY opcode",
+      "Alan Adı Sistemi İstemci-Sunucu Protokolü Spesifikasyonu ve Mesaj Formatı Ayrıntıları",
+      "Beş Yeni Deneysel DNS Kaynak Kaydı Türünün Tanımları",
+      "AFS dağıtık dosya sistemi hizmetlerini bulmak için DNS SRV kayıtları",
+      "Kayıt defterine güncellenen DNS alt çizgili (underscored) düğüm adı spesifikasyonları",
+      "SIP sunucu adreslerini, portlarını ve taşıma protokollerini bulmak için DNS çözümleme prosedürleri",
+      "Çok taraflı oturumların oluşturulması ve sonlandırılması için uygulama katmanı sinyalleşme protokolü",
+      "Uzak olay oluşumlarına abone olmak ve bildirimleri almak için SIP uzantısı",
+      "RAI alanı içinde SIP evrimi için yönetişim prosedürü",
+      "SIP protokolüne yeni özellikler eklenmesinde mimari kurallar",
+      "SIP (Session Initiation Protocol) başlık alanı parametreleri ve parametre değerlerinin IANA kaydı"
+    ]
+  },
+  {
+    "id": "R12-1",
+    "hops": 12,
+    "en": [
+      "Application Bridging for Federated Access Beyond Web (ABFAB) EAP applicability update",
+      "Multi-method authentication framework for link-layer access",
+      "Extensible authentication framework for PPP point-to-point link peer verification",
+      "Internationalization configuration option for PPP Link Control Protocol negotiation",
+      "Additional Link Control Protocol features for PPP to configure and test data-link connections",
+      "Point-to-Point Protocol framework with encapsulation and extensible option negotiation for serial links",
+      "PPP encapsulation scheme and Link Control Protocol for multi-protocol datagram transport",
+      "Point-to-Point Protocol initial configuration options for serial link negotiation",
+      "PPP Internet Protocol Control Protocol for configuring IPv4 network-layer parameters over serial links",
+      "Negotiating robust header compression over the Point-to-Point Protocol for IP datagrams",
+      "Corrections and clarifications to ROHC framework and profiles for IP, UDP, RTP and ESP header compression",
+      "Robust header compression framework with RTP, UDP, ESP and uncompressed profiles"
+    ],
+    "tr": [
+      "Federated Access Beyond Web (ABFAB) EAP uygulanabilirlik güncellemesi için Application Bridging",
+      "Bağlantı katmanı erişimi için çok yöntemli kimlik doğrulama çerçevesi",
+      "PPP noktadan noktaya bağlantı eş doğrulaması için genişletilebilir kimlik doğrulama çerçevesi",
+      "PPP Link Control Protocol müzakeresi için uluslararasılaştırma yapılandırma seçeneği",
+      "Veri bağlantılarını yapılandırmak ve test etmek için PPP'ye yönelik ek Bağlantı Kontrol Protokolü özellikleri",
+      "Seri bağlantılar için kapsülleme ve genişletilebilir seçenek müzakeresi içeren Noktadan Noktaya Protokol çerçevesi",
+      "Çok Protokollü Datagram Taşıma için PPP Kapsülleme Şeması ve Bağlantı Kontrol Protokolü",
+      "Noktadan Noktaya Protokolü Seri Bağlantı Müzakeresi için Başlangıç Yapılandırma Seçenekleri",
+      "PPP Internet Protocol Control Protocol, seri bağlantılar üzerinden IPv4 ağ katmanı parametrelerinin yapılandırılması",
+      "IP datagramları için Noktadan Noktaya Protokol üzerinde sağlam başlık sıkıştırmasının müzakere edilmesi",
+      "IP, UDP, RTP ve ESP başlık sıkıştırması için ROHC çerçevesi ve profillerine yönelik düzeltme ve açıklamalar",
+      "RTP, UDP, ESP ve sıkıştırılmamış profilleri içeren sağlam başlık sıkıştırma çerçevesi (ROHC)"
+    ]
+  },
+  {
+    "id": "R12-2",
+    "hops": 12,
+    "en": [
+      "Portable programming interface offering security services independent of the underlying authentication mechanism",
+      "Language-neutral generic credential and message protection service API for portable security",
+      "Generic Security Service API version 2 revised update for application programming",
+      "GSS-API delegation of user credentials governed by policy approval",
+      "Kerberos version 5 network authentication protocol specification and implementation guidance",
+      "DNS underscored node name specifications updated to registry",
+      "Service record lookup for locating email submission and access services",
+      "IMAP version 4rev1 protocol for remote mailbox access, manipulation, and offline resynchronization",
+      "IMAP extension for server-side message assembly from existing message parts",
+      "Profile of IMAP, mail submission and Sieve for resource-constrained clients",
+      "IMAP extension enabling server-side URL-based authorized access to message data",
+      "Remote mailbox object referencing via IMAP server URLs"
+    ],
+    "tr": [
+      "Altta yatan kimlik doğrulama mekanizmasından bağımsız güvenlik hizmetleri sunan taşınabilir programlama arayüzü",
+      "Dil bağımsız genel kimlik bilgisi ve ileti koruma servisi API'si: taşınabilir güvenlik için",
+      "Uygulama programlama için Genel Güvenlik Servisi API sürüm 2 revize güncellemesi",
+      "Politika onayına bağlı GSS-API kullanıcı kimlik bilgisi devri",
+      "Kerberos sürüm 5 ağ kimlik doğrulama protokolü spesifikasyonu ve uygulama kılavuzu",
+      "Kayıt defterine güncellenen DNS alt çizgili (underscored) düğüm adı spesifikasyonları",
+      "E-posta gönderme ve erişim hizmetlerini bulmak için hizmet kaydı (SRV) sorgulaması",
+      "Uzak posta kutusu erişimi, değiştirme ve çevrimdışı yeniden senkronizasyon için IMAP sürüm 4rev1 protokolü",
+      "IMAP sunucu tarafında mevcut mesaj parçalarından mesaj birleştirme uzantısı",
+      "Kaynakları sınırlı istemciler için IMAP, posta gönderimi ve Sieve profili",
+      "IMAP URL tabanlı sunucu tarafı yetkili mesaj verisi erişimini sağlayan uzantı",
+      "IMAP sunucu URL'leri üzerinden uzak posta kutusu nesne referansı"
+    ]
+  },
+  {
+    "id": "R12-3",
+    "hops": 12,
+    "en": [
+      "Conveying civic and geospatial access-network location objects in RADIUS and Diameter",
+      "RADIUS proxying of change-of-authorization and disconnect messages",
+      "Dynamic RADIUS session disconnection and authorization changes",
+      "RADIUS/1.1 variant negotiating ALPN to eliminate MD5-based packet authentication",
+      "TLS-based transport profile for RADIUS server trust",
+      "Retiring obsolete TLS 1.0 and TLS 1.1 transport security versions",
+      "WebDAV extension for standardized calendar access, management and sharing using iCalendar",
+      "Calendar component for publishing available and unavailable time periods",
+      "Data format for representing calendar and scheduling information such as events and to-dos",
+      "Allowing forbidden characters in iCalendar and vCard parameter values",
+      "Electronic business card data format for contact information exchange",
+      "Additional vCard properties aligning features with the JSContact data format"
+    ],
+    "tr": [
+      "RADIUS ve Diameter'da adresli (civic) ve coğrafi uzamsal erişim ağı konum nesnelerinin iletilmesi",
+      "RADIUS üzerinden Change-of-Authorization ve Disconnect mesajlarının proxy'lenmesi",
+      "Dinamik RADIUS oturum sonlandırma ve yetkilendirme değişiklikleri",
+      "ALPN müzakere eden, MD5 tabanlı paket kimlik doğrulamasını ortadan kaldıran RADIUS/1.1 varyantı",
+      "RADIUS sunucu güveni için TLS tabanlı taşıma profili",
+      "Eski TLS 1.0 ve TLS 1.1 taşıma güvenliği sürümlerinin kullanımdan kaldırılması",
+      "iCalendar kullanarak takvim erişimi, yönetimi ve paylaşımı için standartlaştırılmış WebDAV uzantısı",
+      "Kullanılabilir ve kullanılamayan zaman dilimlerini yayımlamak için iCalendar bileşeni",
+      "Etkinlik ve yapılacak işler gibi takvim ve planlama bilgilerini temsil etmeye yönelik veri formatı",
+      "iCalendar ve vCard parametre değerlerinde yasaklı karakterlere izin verilmesi",
+      "İletişim bilgisi alışverişi için elektronik iş kartı (vCard) veri formatı",
+      "JSContact veri formatıyla özellikleri hizalayan ek vCard özellikleri"
+    ]
+  },
+  {
+    "id": "R12-4",
+    "hops": 12,
+    "en": [
+      "SIP Geolocation header parameter identifying the hostname of the entity adding location values",
+      "Geographic location conveyance and location-based routing within SIP signaling",
+      "Content-ID header for referencing complete SIP message bodies and their metadata via URLs",
+      "SIP message body handling and MIME support in user agents",
+      "Application-layer signaling protocol for creating, modifying, and ending multimedia sessions",
+      "Retiring obsolete TLS 1.0 and TLS 1.1 transport security versions",
+      "IMAP version 4rev1 protocol for remote mailbox access, manipulation, and offline resynchronization",
+      "IMAP extension for server-side message assembly from existing message parts",
+      "Profile of IMAP, mail submission and Sieve for resource-constrained clients",
+      "IMAP extension enabling server-side URL-based authorized access to message data",
+      "Remote mailbox object referencing via IMAP server URLs",
+      "New access identifiers for IMAP URLAUTH URL access restriction, including streaming"
+    ],
+    "tr": [
+      "Konum değerini ekleyen varlığın ana bilgisayar adını belirleyen SIP Geolocation başlık parametresi",
+      "SIP sinyalizasyonunda coğrafi konum iletimi ve konum tabanlı yönlendirme (Geographic location conveyance)",
+      "Tam SIP mesaj gövdelerinin ve üst verilerinin URL'ler aracılığıyla referans verilmesine yönelik Content-ID başlığı",
+      "SIP mesaj gövdesi işleme ve kullanıcı ajanlarında MIME desteği",
+      "Çok ortamlı oturumların oluşturulması, değiştirilmesi ve sonlandırılması için uygulama katmanı sinyalizasyon protokolü",
+      "Eski TLS 1.0 ve TLS 1.1 taşıma güvenliği sürümlerinin kullanımdan kaldırılması",
+      "Uzak posta kutusu erişimi, değiştirme ve çevrimdışı yeniden senkronizasyon için IMAP sürüm 4rev1 protokolü",
+      "IMAP sunucu tarafında mevcut mesaj parçalarından mesaj birleştirme uzantısı",
+      "Kaynakları sınırlı istemciler için IMAP, posta gönderimi ve Sieve profili",
+      "IMAP URL tabanlı sunucu tarafı yetkili mesaj verisi erişimini sağlayan uzantı",
+      "IMAP sunucu URL'leri üzerinden uzak posta kutusu nesne referansı",
+      "IMAP URLAUTH URL erişim kısıtlaması için, akış (streaming) dahil yeni erişim tanımlayıcıları"
+    ]
+  },
+  {
+    "id": "R13-1",
+    "hops": 13,
+    "en": [
+      "Enhanced 3270 terminal emulation protocol extensions beyond conventional tn3270 practices",
+      "Uniform resource identifier scheme for TN3270 terminal sessions",
+      "Uniform Resource Locator syntax and semantics for locating Internet resources",
+      "Specification of the file URI scheme syntax and practices",
+      "Method for entering IPv6 scoped address zone identifiers in user interfaces",
+      "Architecture, textual representation and usage of scoped IPv6 addresses across different scopes",
+      "Scope definitions for IPv6 multicast addresses",
+      "IPv6 addressing model, address notation, and unicast, anycast, multicast address definitions",
+      "Default stable IPv6 interface identifier generation via SLAAC",
+      "Encapsulating IPv6, IPv4 and ARP packets over Fibre Channel networks",
+      "IANA allocation guidelines for ARP protocol name spaces and experimental values",
+      "Two-phase diskless client address discovery and boot file selection using IP/UDP bootstrap protocol",
+      "Optional vendor-specific parameters carried in BOOTP messages to supply additional host configuration data"
+    ],
+    "tr": [
+      "Geleneksel tn3270 uygulamalarının ötesine geçen gelişmiş 3270 terminal emülasyon protokolü uzantıları",
+      "TN3270 terminal oturumları için Tekdüzen Kaynak Tanımlayıcısı (URI) şeması",
+      "İnternet kaynaklarını konumlandırmaya yönelik Uniform Resource Locator sözdizimi ve anlambilimi",
+      "\"file\" URI şemasının sözdizimi ve yaygın kullanım tanımı",
+      "Kullanıcı arayüzlerinde IPv6 kapsamlı (scoped) adres bölge tanımlayıcılarının girilmesine yönelik yöntem",
+      "Kapsamlı IPv6 adreslerinin farklı kapsamlarda mimarisi, metinsel gösterimi ve kullanımı",
+      "IPv6 çok noktaya yayın (multicast) adresleri için kapsam tanımları",
+      "IPv6 adresleme modeli, adres gösterimi ve tekil, anycast ve çoklu yayın adres tanımları",
+      "SLAAC ile kararlı IPv6 arayüz tanımlayıcısı oluşturma önerisi",
+      "Kapsülleme IPv6, IPv4 ve ARP paketlerinin Fibre Channel ağları üzerinden iletilmesi",
+      "ARP protokolü isim alanları ve deneysel değerler için IANA tahsis yönergeleri",
+      "IP/UDP bootstrap protokolü kullanılarak iki aşamalı diskless istemci adres keşfi ve önyükleme dosyası seçimi",
+      "Ek ana bilgisayar yapılandırma verisi sağlamak için BOOTP iletilerinde taşınan isteğe bağlı satıcıya özgü parametreler"
+    ]
+  },
+  {
+    "id": "R13-2",
+    "hops": 13,
+    "en": [
+      "Common format and design issues for defining new IPv6 extension headers",
+      "Version 6 specification of the Internet Protocol for next generation addressing",
+      "Handling of IPv6 extension headers by intermediate nodes and IANA registration",
+      "IANA parameter assignment guidance for IP, ICMP, UDP and TCP header fields",
+      "Management procedures for the service name and transport port registry",
+      "DNS resource record for locating servers of specific protocols and domains",
+      "DNS underscored node name specifications updated to registry",
+      "DNS SRV records for locating AFS distributed file system services",
+      "Five new experimental DNS resource record type definitions",
+      "Domain Name System client-server protocol specification and message format details",
+      "Bit-string label type for binary-named domain name tree storage",
+      "Backward-compatible DNS protocol growth and capability advertisement via EDNS(0)",
+      "DNS wire protocol extension mechanisms for capability advertisement and growth"
+    ],
+    "tr": [
+      "Yeni IPv6 genişletme başlıklarının tanımlanması için ortak format ve tasarım sorunları (Common format and design issues for IPv6 extension headers)",
+      "Yeni nesil adresleme için Internet Protocol Sürüm 6 spesifikasyonu",
+      "Ara düğümler tarafından IPv6 genişletme başlıklarının işlenmesi ve IANA kaydı",
+      "IP, ICMP, UDP ve TCP başlık alanları için IANA parametre atama kılavuzu",
+      "Hizmet adı ve taşıma portu kaydının yönetim prosedürleri",
+      "Belirli protokol ve alan adlarına ait sunucuları bulmak için DNS kaynak kaydı",
+      "Kayıt defterine güncellenen DNS alt çizgili (underscored) düğüm adı spesifikasyonları",
+      "AFS dağıtık dosya sistemi hizmetlerini bulmak için DNS SRV kayıtları",
+      "Beş Yeni Deneysel DNS Kaynak Kaydı Türünün Tanımları",
+      "Alan Adı Sistemi İstemci-Sunucu Protokolü Spesifikasyonu ve Mesaj Formatı Ayrıntıları",
+      "İkili adlandırılmış alan adı ağacı depolaması için bit dizisi etiket türü",
+      "EDNS(0) aracılığıyla geriye dönük uyumlu DNS protokol gelişimi ve yetenek bildirimi",
+      "Yetenek duyurusu ve büyüme için DNS tel protokolü uzantı mekanizmaları"
+    ]
+  },
+  {
+    "id": "R13-3",
+    "hops": 13,
+    "en": [
+      "Switching provider edge protection for static multi-segment MPLS and MPLS-TP pseudowires",
+      "Signaling active and standby status of redundant pseudowires",
+      "Pseudowire establishment and maintenance via LDP signaling",
+      "Label advertisement behavior for LDP forwarding equivalence classes",
+      "Label distribution procedures for MPLS label bindings between label switching routers",
+      "Entropy labels for MPLS load balancing across networks",
+      "RSVP extensions for establishing label-switched tunnel paths in MPLS networks",
+      "Route exclusion signaling extensions for RSVP-TE path setup",
+      "GMPLS extensions for multi-layer and multi-region network operation",
+      "OSPF routing protocol encodings supporting GMPLS control plane traffic engineering",
+      "OSPF version 2 extensions for intra-area traffic engineering",
+      "Advertising router local addresses in OSPF traffic engineering extensions",
+      "OSPF routing over cross-address-family MPLS traffic engineering tunnels"
+    ],
+    "tr": [
+      "Statik çok segmentli MPLS ve MPLS-TP sözde teller için anahtarlamalı sağlayıcı kenar (PE) koruması",
+      "Yedekli sanal kanalların (pseudowire) aktif ve bekleme durumunun sinyalizasyonu",
+      "LDP sinyalleşmesiyle sözde tel kurulumu ve bakımı",
+      "LDP iletim eşdeğer sınıfları (FEC) için etiket duyuru davranışı",
+      "MPLS etiket bağlantıları için etiket anahtarlama yönlendiriciler arasında etiket dağıtım prosedürleri",
+      "Ağlar arası MPLS yük dengelemesi için Entropy labels",
+      "MPLS ağlarında etiketli anahtarlamalı tünel yollarının kurulması için RSVP uzantıları",
+      "RSVP-TE yol kurulumu için rota dışlama sinyalleşme uzantıları",
+      "Çok katmanlı ve çok bölgeli ağ işletimi için GMPLS protokol uzantıları",
+      "GMPLS kontrol düzlemi trafik mühendisliği için OSPF yönlendirme protokolü kodlamaları",
+      "OSPF sürüm 2 alan içi trafik mühendisliği uzantıları",
+      "OSPF trafik mühendisliği uzantılarında yönlendirici yerel adreslerinin duyurulması",
+      "Adres aileleri arası MPLS trafik mühendisliği tünelleri üzerinden OSPF yönlendirmesi"
+    ]
+  },
+  {
+    "id": "R13-4",
+    "hops": 13,
+    "en": [
+      "Dynamic placement of segments in multi-segment pseudowires",
+      "Segmented pseudowire interconnection across heterogeneous packet network domains",
+      "Pseudowire control-word preference change via Label Request",
+      "Pseudowire establishment and maintenance via LDP signaling",
+      "Label advertisement behavior for LDP forwarding equivalence classes",
+      "Mechanisms and TLVs for constraint-based LSP setup using label distribution",
+      "MPLS Working Group consensus selecting RSVP-TE as traffic engineering signaling protocol",
+      "CR-LDP signaling extensions supporting Generalized MPLS for time, wavelength, and spatial switching",
+      "Link bundling construct for unambiguous GMPLS label switched path resource identification",
+      "Functional description of MPLS signaling extensions for time, wavelength, and spatial switching",
+      "GMPLS signaling extensions for controlling G.709 Optical Transport Network technology",
+      "GMPLS signaling for newer G.709 Optical Transport Network containers",
+      "Registry procedure update for GMPLS optical transport network signal types"
+    ],
+    "tr": [
+      "Çok segmentli pseudowire'larda segmentlerin dinamik yerleştirilmesi",
+      "Heterojen paket ağ alanları arasında segmentli sanal hat (pseudowire) bağlantısı",
+      "Label Request üzerinden pseudowire control-word tercihinin değiştirilmesi",
+      "LDP sinyalleşmesiyle sözde tel kurulumu ve bakımı",
+      "LDP iletim eşdeğer sınıfları (FEC) için etiket duyuru davranışı",
+      "Etiket dağıtımı kullanarak kısıt tabanlı LSP kurulumu için mekanizmalar ve TLV'ler",
+      "MPLS Çalışma Grubu'nun trafik mühendisliği sinyalleme protokolü olarak RSVP-TE'yi seçmesine ilişkin fikir birliği",
+      "Zaman, dalga boyu ve uzamsal anahtarlamayı destekleyen Genelleştirilmiş MPLS için CR-LDP sinyalleme uzantıları",
+      "Belirsiz GMPLS etiketli anahtarlamalı yol kaynak tanımlaması için bağlantı paketleme yapısı",
+      "Zaman, dalga boyu ve uzamsal anahtarlama için MPLS sinyalleme uzantılarının işlevsel açıklaması",
+      "G.709 Optik Taşıma Ağı teknolojisini kontrol etmek için GMPLS sinyalizasyon uzantıları",
+      "Daha yeni G.709 Optical Transport Network konteynerleri için GMPLS sinyalleme",
+      "GMPLS OTN sinyal türü kaydı için IANA tahsis prosedürleri"
+    ]
+  },
+  {
+    "id": "R14-1",
+    "hops": 14,
+    "en": [
+      "Dynamic IS-IS router name-to-system mapping flooding",
+      "Intermediate system identifier in IS-IS link state purge messages",
+      "Consistent handling of unsupported and invalid type-length-value tuples in IS-IS protocol data units",
+      "IS-IS link state extensions for traffic engineering metrics",
+      "IS-IS encoding for GMPLS label switching routing",
+      "GMPLS extensions for multi-layer and multi-region network operation",
+      "Route exclusion signaling extensions for RSVP-TE path setup",
+      "RSVP extensions for establishing label-switched tunnel paths in MPLS networks",
+      "Entropy labels for MPLS load balancing across networks",
+      "Label distribution procedures for MPLS label bindings between label switching routers",
+      "Label advertisement behavior for LDP forwarding equivalence classes",
+      "Pseudowire establishment and maintenance via LDP signaling",
+      "Pseudowire control-word preference change via Label Request",
+      "Segmented pseudowire interconnection across heterogeneous packet network domains"
+    ],
+    "tr": [
+      "Dinamik IS-IS yönlendirici adı–sistem kimliği eşlemesinin yayılımı (flooding)",
+      "IS-IS bağlantı durumu temizleme (purge) mesajlarında ara sistem tanımlayıcısı (IS-IS ID)",
+      "IS-IS protokol veri birimlerinde desteklenmeyen ve geçersiz tür-uzunluk-değer demetlerinin tutarlı işlenmesi",
+      "Trafik mühendisliği metrikleri için IS-IS bağlantı durumu uzantıları",
+      "GMPLS etiket anahtarlamalı yönlendirme için IS-IS kodlaması",
+      "Çok katmanlı ve çok bölgeli ağ işletimi için GMPLS protokol uzantıları",
+      "RSVP-TE yol kurulumu için rota dışlama sinyalleşme uzantıları",
+      "MPLS ağlarında etiketli anahtarlamalı tünel yollarının kurulması için RSVP uzantıları",
+      "Ağlar arası MPLS yük dengelemesi için Entropy labels",
+      "MPLS etiket bağlantıları için etiket anahtarlama yönlendiriciler arasında etiket dağıtım prosedürleri",
+      "LDP iletim eşdeğer sınıfları (FEC) için etiket duyuru davranışı",
+      "LDP sinyalleşmesiyle sözde tel kurulumu ve bakımı",
+      "Label Request üzerinden pseudowire control-word tercihinin değiştirilmesi",
+      "Heterojen paket ağ alanları arasında segmentli sanal hat (pseudowire) bağlantısı"
+    ]
+  },
+  {
+    "id": "R14-2",
+    "hops": 14,
+    "en": [
+      "Second version of a JSON data model for contacts with optional card identifier",
+      "Rules for converting contact data between JSContact and vCard formats",
+      "Electronic business card data format for contact information exchange",
+      "Allowing forbidden characters in iCalendar and vCard parameter values",
+      "Data format for representing calendar and scheduling information such as events and to-dos",
+      "Calendar component for publishing available and unavailable time periods",
+      "WebDAV extension for standardized calendar access, management and sharing using iCalendar",
+      "Retiring obsolete TLS 1.0 and TLS 1.1 transport security versions",
+      "TLS-based transport profile for RADIUS server trust",
+      "RADIUS/1.1 variant negotiating ALPN to eliminate MD5-based packet authentication",
+      "Network access server authentication and configuration exchange protocol for dial-in users",
+      "Formal naming of RADIUS attribute data types and registry",
+      "RADIUS attributes for IEEE 802 local area network access",
+      "RADIUS usage guidelines for IEEE 802.1X authenticators"
+    ],
+    "tr": [
+      "İsteğe bağlı kart tanımlayıcısına sahip, kişiler için JSON veri modelinin 2. sürümü",
+      "JSContact ile vCard formatları arasında kişi verisi dönüştürme kuralları",
+      "İletişim bilgisi alışverişi için elektronik iş kartı (vCard) veri formatı",
+      "iCalendar ve vCard parametre değerlerinde yasaklı karakterlere izin verilmesi",
+      "Etkinlik ve yapılacak işler gibi takvim ve planlama bilgilerini temsil etmeye yönelik veri formatı",
+      "Kullanılabilir ve kullanılamayan zaman dilimlerini yayımlamak için iCalendar bileşeni",
+      "iCalendar kullanarak takvim erişimi, yönetimi ve paylaşımı için standartlaştırılmış WebDAV uzantısı",
+      "Eski TLS 1.0 ve TLS 1.1 taşıma güvenliği sürümlerinin kullanımdan kaldırılması",
+      "RADIUS sunucu güveni için TLS tabanlı taşıma profili",
+      "ALPN müzakere eden, MD5 tabanlı paket kimlik doğrulamasını ortadan kaldıran RADIUS/1.1 varyantı",
+      "Dial-in kullanıcıları için ağ erişim sunucusu kimlik doğrulama ve yapılandırma değişim protokolü",
+      "RADIUS öznitelik veri türlerinin resmi adlandırılması ve IANA kaydı",
+      "IEEE 802 yerel alan ağı erişimi için RADIUS öznitelikleri",
+      "IEEE 802.1X kimlik doğrulayıcılar için RADIUS kullanım yönergeleri"
+    ]
+  },
+  {
+    "id": "R14-3",
+    "hops": 14,
+    "en": [
+      "Connectivity verification and defect indication for MPLS-TP Label Switched Paths",
+      "Consolidated IANA registry for Generic Associated Channel parameters",
+      "Generic control channel for MPLS LSPs and sections using a reserved label",
+      "Label stack encoding for labeled packet transmission over PPP and LAN links",
+      "Renaming the MPLS label stack EXP field to a Traffic Class field",
+      "Fault detection for MPLS label switched path data planes",
+      "Internet host protocol requirements for communication layers, standards-track specification",
+      "Clarified semantics for the service type field in IPv4 datagram headers affecting routing priorities",
+      "Internet host protocol requirements for application and support layers, standards-track specification",
+      "Corrective revisions resolving ambiguities in the domain name resolution system specification",
+      "Public key, delegation signer and signature resource records for DNS origin authentication",
+      "DNSSEC DNSKEY algorithm implementation status applicability statement",
+      "RSA/SHA-1 signature and RSA key record formats for domain name system",
+      "Storing RSA keys and RSA/MD5 signatures in DNS resource records"
+    ],
+    "tr": [
+      "MPLS-TP Etiket Anahtarlamalı Yollar (LSP) için bağlantı doğrulama ve hata bildirimi (Connectivity verification and defect indication)",
+      "Generic Associated Channel parametreleri için birleştirilmiş IANA kaydı",
+      "Ayrılmış bir etiket kullanan MPLS LSP'leri ve bölümleri için genel kontrol kanalı",
+      "PPP ve LAN bağlantılarında etiketli paket iletimi için etiket yığını kodlaması",
+      "MPLS etiket yığını EXP alanının Trafik Sınıfı (Traffic Class) alanı olarak yeniden adlandırılması",
+      "MPLS etiket anahtarlamalı yol veri düzlemleri için arıza tespiti",
+      "Standart Yolundaki Spesifikasyon: İnternet Sunucusu Protokolü Gereksinimleri, İletişim Katmanları",
+      "Yönlendirme önceliklerini etkileyen, IPv4 veri gramı başlıklarındaki hizmet türü alanının netleştirilmiş anlamları",
+      "Standart Yolundaki Spesifikasyon: İnternet Sunucusu Protokolü Gereksinimleri, Uygulama ve Destek Katmanları",
+      "Alan adı çözümleme sistemi spesifikasyonundaki belirsizlikleri gideren düzeltici revizyonlar",
+      "DNS kaynak kimlik doğrulaması için Public Key, Delegation Signer ve Signature kaynak kayıtları",
+      "DNSSEC DNSKEY algoritma uygulama durumu için uygulanabilirlik beyanı",
+      "Alan adı sistemi için RSA/SHA-1 imzası ve RSA anahtar kaydı biçimleri",
+      "DNS kaynak kayıtlarında RSA anahtarlarının ve RSA/MD5 imzalarının saklanması"
+    ]
+  },
+  {
+    "id": "R14-4",
+    "hops": 14,
+    "en": [
+      "Optional key and sequence number fields for generic routing encapsulation headers",
+      "Generic encapsulation protocol for tunneling one network layer over another",
+      "Explicit Congestion Notification propagation through IP-in-IP tunnels with intervening shim headers",
+      "Rules for handling ECN bits across IP-in-IP tunnel encapsulation",
+      "Explicit congestion notification bits integrated into TCP and IP headers",
+      "Differentiated services field definition within IPv4 and IPv6 packet headers",
+      "Clarified semantics for the service type field in IPv4 datagram headers affecting routing priorities",
+      "Internet host protocol requirements for application and support layers, standards-track specification",
+      "Corrective revisions resolving ambiguities in the domain name resolution system specification",
+      "Clarifying case sensitivity rules for Domain Name System names",
+      "Framework document defining IDNA revision terminology and common concepts",
+      "Internationalized domain names with Unicode characters mapped to ASCII via IDNA",
+      "Protocol for registering and resolving internationalized domain names via IDNA",
+      "Punycode Bootstring encoding transforming Unicode strings into ASCII for IDNA domain names"
+    ],
+    "tr": [
+      "Genel yönlendirme kapsüllemesi (GRE) başlıkları için isteğe bağlı anahtar ve sıra numarası alanları",
+      "Bir ağ katmanını diğeri üzerinden tünellemek için genel kapsülleme protokolü",
+      "Araya ara başlıklar (shim header) girilmiş IP-in-IP tünelleri üzerinden Explicit Congestion Notification yayılımı",
+      "IP-içinde-IP tünellerinde ECN bitlerinin kapsülleme ve çözme kuralları",
+      "TCP ve IP başlıklarına entegre edilmiş açık tıkanıklık bildirimi (ECN) bitleri",
+      "IPv4 ve IPv6 paket başlıklarında Differentiated Services alanı tanımı",
+      "Yönlendirme önceliklerini etkileyen, IPv4 veri gramı başlıklarındaki hizmet türü alanının netleştirilmiş anlamları",
+      "Standart Yolundaki Spesifikasyon: İnternet Sunucusu Protokolü Gereksinimleri, Uygulama ve Destek Katmanları",
+      "Alan adı çözümleme sistemi spesifikasyonundaki belirsizlikleri gideren düzeltici revizyonlar",
+      "Alan Adı Sistemi (DNS) adlarında büyük-küçük harf duyarsızlığının açıklanması",
+      "IDNA revizyonu için terimler ve ortak kavramları tanımlayan çerçeve belgesi",
+      "IDNA aracılığıyla ASCII'ye eşlenen Unicode karakterli uluslararasılaştırılmış alan adları",
+      "IDNA üzerinden uluslararası alan adlarının kaydı ve çözümlemesi için protokol",
+      "IDNA alan adları için Unicode dizgilerini ASCII'ye dönüştüren Punycode Bootstring kodlaması"
+    ]
+  },
+  {
+    "id": "R15-1",
+    "hops": 15,
+    "en": [
+      "Remote mailbox access and message manipulation protocol, IMAP version 4rev2",
+      "IMAP version 4rev1 protocol for remote mailbox access, manipulation, and offline resynchronization",
+      "Service record lookup for locating email submission and access services",
+      "DNS underscored node name specifications updated to registry",
+      "DNS resource record for locating servers of specific protocols and domains",
+      "Management procedures for the service name and transport port registry",
+      "IANA parameter assignment guidance for IP, ICMP, UDP and TCP header fields",
+      "Handling of IPv6 extension headers by intermediate nodes and IANA registration",
+      "Version 6 specification of the Internet Protocol for next generation addressing",
+      "Flow label field definition and labeling rules for IPv6 traffic classification",
+      "Receiver-initiated RSVP reservation setup protocol for integrated services networks, version 1",
+      "Generalized RSVP ASSOCIATION object extensions for MPLS",
+      "RSVP-TE signaling extensions supporting Generalized MPLS for time, wavelength, and spatial switching",
+      "GMPLS switching type and channel set label for channel switching",
+      "Generalized Multi-Protocol Label Switching architecture for dynamically provisioned optical and packet transport networks"
+    ],
+    "tr": [
+      "Uzak posta kutusu erişimi ve ileti işleme protokolü, IMAP sürüm 4rev2",
+      "Uzak posta kutusu erişimi, değiştirme ve çevrimdışı yeniden senkronizasyon için IMAP sürüm 4rev1 protokolü",
+      "E-posta gönderme ve erişim hizmetlerini bulmak için hizmet kaydı (SRV) sorgulaması",
+      "Kayıt defterine güncellenen DNS alt çizgili (underscored) düğüm adı spesifikasyonları",
+      "Belirli protokol ve alan adlarına ait sunucuları bulmak için DNS kaynak kaydı",
+      "Hizmet adı ve taşıma portu kaydının yönetim prosedürleri",
+      "IP, ICMP, UDP ve TCP başlık alanları için IANA parametre atama kılavuzu",
+      "Ara düğümler tarafından IPv6 genişletme başlıklarının işlenmesi ve IANA kaydı",
+      "Yeni nesil adresleme için Internet Protocol Sürüm 6 spesifikasyonu",
+      "IPv6 trafik sınıflandırması için Flow Label alanı tanımı ve etiketleme kuralları (Flow label field definition)",
+      "Entegre servisler ağları için alıcı tarafından başlatılan RSVP rezervasyon kurulum protokolü, sürüm 1",
+      "MPLS için Generalized RSVP ASSOCIATION nesnesi genişletmeleri",
+      "Zaman, dalga boyu ve uzamsal anahtarlamayı destekleyen Genelleştirilmiş MPLS için RSVP-TE sinyalleme uzantıları",
+      "Kanal anahtarlaması için GMPLS anahtarlama türü ve kanal kümesi etiketi",
+      "Dinamik olarak sağlanan optik ve paket taşıma ağları için Genelleştirilmiş Çok Protokollü Etiket Anahtarlama mimarisi"
+    ]
+  },
+  {
+    "id": "R15-2",
+    "hops": 15,
+    "en": [
+      "Tunneling Frame Relay data link frames across IP networks using L2TPv3",
+      "L2TPv3 circuit status AVP finer-grained error state values",
+      "Layer Two Tunneling Protocol Version 3 encapsulation and control for tunneling Layer 2 connections",
+      "Explicit Congestion Notification propagation through IP-in-IP tunnels with intervening shim headers",
+      "Rules for handling ECN bits across IP-in-IP tunnel encapsulation",
+      "Explicit congestion notification bits integrated into TCP and IP headers",
+      "Differentiated services field definition within IPv4 and IPv6 packet headers",
+      "Clarified semantics for the service type field in IPv4 datagram headers affecting routing priorities",
+      "OSI IS-IS integrated interior routing protocol for TCP/IP and dual-stack networks",
+      "HMAC-MD5 authentication of IS-IS protocol data units",
+      "Intermediate system identifier in IS-IS link state purge messages",
+      "Consistent handling of unsupported and invalid type-length-value tuples in IS-IS protocol data units",
+      "IS-IS link state extensions for traffic engineering metrics",
+      "IS-IS encoding for GMPLS label switching routing",
+      "Revised GMPLS switching capability and switching type field definitions"
+    ],
+    "tr": [
+      "L2TPv3 kullanarak Frame Relay veri bağlantı katmanı çerçevelerini IP ağları üzerinden tünelleme",
+      "L2TPv3 devre durumu AVP daha ayrıntılı hata durumu değerleri",
+      "Katman İki Tünelleme Protokolü Sürüm 3 kapsüllemesi ve Katman 2 bağlantılarının tünellenmesi için kontrol",
+      "Araya ara başlıklar (shim header) girilmiş IP-in-IP tünelleri üzerinden Explicit Congestion Notification yayılımı",
+      "IP-içinde-IP tünellerinde ECN bitlerinin kapsülleme ve çözme kuralları",
+      "TCP ve IP başlıklarına entegre edilmiş açık tıkanıklık bildirimi (ECN) bitleri",
+      "IPv4 ve IPv6 paket başlıklarında Differentiated Services alanı tanımı",
+      "Yönlendirme önceliklerini etkileyen, IPv4 veri gramı başlıklarındaki hizmet türü alanının netleştirilmiş anlamları",
+      "TCP/IP ve Çift Yığınlı Ağlar için OSI IS-IS Bütünleşik İç Yönlendirme Protokolü",
+      "IS-IS protokol veri birimlerinin HMAC-MD5 ile kimlik doğrulaması",
+      "IS-IS bağlantı durumu temizleme (purge) mesajlarında ara sistem tanımlayıcısı (IS-IS ID)",
+      "IS-IS protokol veri birimlerinde desteklenmeyen ve geçersiz tür-uzunluk-değer demetlerinin tutarlı işlenmesi",
+      "Trafik mühendisliği metrikleri için IS-IS bağlantı durumu uzantıları",
+      "GMPLS etiket anahtarlamalı yönlendirme için IS-IS kodlaması",
+      "Gözden geçirilmiş GMPLS anahtarlama kapasitesi ve anahtarlama türü alanı tanımları"
+    ]
+  },
+  {
+    "id": "R15-3",
+    "hops": 15,
+    "en": [
+      "Extension enabling non-ASCII character sets in email message header fields for multilingual mail",
+      "Mail header encoding scheme for representing non-ASCII text in legacy headers within MIME messages",
+      "Headers describing structure of MIME message bodies",
+      "UTF-8 internationalized email header addressing",
+      "Syntax specification for text messages exchanged as electronic mail",
+      "Specification for formatting ARPA Internet text messages with simplified addressing and retransmission",
+      "Internet host protocol requirements for application and support layers, standards-track specification",
+      "Clarified semantics for the service type field in IPv4 datagram headers affecting routing priorities",
+      "Internet host protocol requirements for communication layers, standards-track specification",
+      "Fault detection for MPLS label switched path data planes",
+      "Renaming the MPLS label stack EXP field to a Traffic Class field",
+      "Label stack encoding for labeled packet transmission over PPP and LAN links",
+      "Generic control channel for MPLS LSPs and sections using a reserved label",
+      "Consolidated IANA registry for Generic Associated Channel parameters",
+      "Packet loss and delay measurement methods for MPLS network performance monitoring"
+    ],
+    "tr": [
+      "Çok dilli posta için e-posta iletisi başlık alanlarında ASCII dışı karakter kümelerine izin veren uzantı",
+      "MIME iletilerinde eski başlıklardaki ASCII dışı metinleri göstermek için posta başlığı kodlama şeması",
+      "MIME mesaj gövdelerinin yapısını tanımlayan başlıklar",
+      "UTF-8 uluslararasılaştırılmış e-posta başlığı adresleme",
+      "Elektronik posta ile alışverişe konu metin iletileri için sözdizimi spesifikasyonu",
+      "ARPA Internet metin mesajlarının basitleştirilmiş adresleme ve yeniden iletim ile biçimlendirilmesine ilişkin spesifikasyon",
+      "Standart Yolundaki Spesifikasyon: İnternet Sunucusu Protokolü Gereksinimleri, Uygulama ve Destek Katmanları",
+      "Yönlendirme önceliklerini etkileyen, IPv4 veri gramı başlıklarındaki hizmet türü alanının netleştirilmiş anlamları",
+      "Standart Yolundaki Spesifikasyon: İnternet Sunucusu Protokolü Gereksinimleri, İletişim Katmanları",
+      "MPLS etiket anahtarlamalı yol veri düzlemleri için arıza tespiti",
+      "MPLS etiket yığını EXP alanının Trafik Sınıfı (Traffic Class) alanı olarak yeniden adlandırılması",
+      "PPP ve LAN bağlantılarında etiketli paket iletimi için etiket yığını kodlaması",
+      "Ayrılmış bir etiket kullanan MPLS LSP'leri ve bölümleri için genel kontrol kanalı",
+      "Generic Associated Channel parametreleri için birleştirilmiş IANA kaydı",
+      "MPLS ağ performans izleme için paket kaybı ve gecikme ölçüm yöntemleri"
+    ]
+  },
+  {
+    "id": "R15-4",
+    "hops": 15,
+    "en": [
+      "Multiplexing multiple media sessions over one transport using SDP BUNDLE negotiation",
+      "Session Description Protocol mechanism for negotiating a shared multimedia session view",
+      "Application-layer signaling protocol for creating and terminating multiparty sessions",
+      "DNS resolution procedures for finding SIP server addresses, ports, and transports",
+      "DNS underscored node name specifications updated to registry",
+      "DNS resource record for locating servers of specific protocols and domains",
+      "Management procedures for the service name and transport port registry",
+      "IANA parameter assignment guidance for IP, ICMP, UDP and TCP header fields",
+      "Handling of IPv6 extension headers by intermediate nodes and IANA registration",
+      "Version 6 specification of the Internet Protocol for next generation addressing",
+      "Flow label field definition and labeling rules for IPv6 traffic classification",
+      "Receiver-initiated RSVP reservation setup protocol for integrated services networks, version 1",
+      "Generalized RSVP ASSOCIATION object extensions for MPLS",
+      "GMPLS end-to-end LSP protection and restoration signaling using RSVP-TE extensions",
+      "Functional description of MPLS signaling extensions for time, wavelength, and spatial switching"
+    ],
+    "tr": [
+      "SDP BUNDLE müzakeresi kullanarak birden fazla medya oturumunun tek bir taşıma üzerinden çoklanması",
+      "Ortak bir çok ortamlı oturum görünümünü müzakere etmek için Oturum Tanımlama Protokolü mekanizması",
+      "Çok taraflı oturumların oluşturulması ve sonlandırılması için uygulama katmanı sinyalleşme protokolü",
+      "SIP sunucu adreslerini, portlarını ve taşıma protokollerini bulmak için DNS çözümleme prosedürleri",
+      "Kayıt defterine güncellenen DNS alt çizgili (underscored) düğüm adı spesifikasyonları",
+      "Belirli protokol ve alan adlarına ait sunucuları bulmak için DNS kaynak kaydı",
+      "Hizmet adı ve taşıma portu kaydının yönetim prosedürleri",
+      "IP, ICMP, UDP ve TCP başlık alanları için IANA parametre atama kılavuzu",
+      "Ara düğümler tarafından IPv6 genişletme başlıklarının işlenmesi ve IANA kaydı",
+      "Yeni nesil adresleme için Internet Protocol Sürüm 6 spesifikasyonu",
+      "IPv6 trafik sınıflandırması için Flow Label alanı tanımı ve etiketleme kuralları (Flow label field definition)",
+      "Entegre servisler ağları için alıcı tarafından başlatılan RSVP rezervasyon kurulum protokolü, sürüm 1",
+      "MPLS için Generalized RSVP ASSOCIATION nesnesi genişletmeleri",
+      "RSVP-TE uzantılarını kullanan GMPLS uçtan uca LSP koruma ve geri yükleme sinyalleşmesi",
+      "Zaman, dalga boyu ve uzamsal anahtarlama için MPLS sinyalleme uzantılarının işlevsel açıklaması"
+    ]
+  }
+]

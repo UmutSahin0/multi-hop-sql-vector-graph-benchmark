@@ -1,0 +1,302 @@
+{
+  "Q008cd345": {
+    "source": "kanatest",
+    "target": "bbdb3",
+    "hops": 12
+  },
+  "Q06e3385c": {
+    "source": "sitecopy",
+    "target": "openjdk-17-jdk-headless",
+    "hops": 15
+  },
+  "Q0816318a": {
+    "source": "apkinfo",
+    "target": "qml-module-org-kde-ksysguard",
+    "hops": 14
+  },
+  "Q086a6e64": {
+    "source": "schleuder-cli",
+    "target": "augeas-lenses",
+    "hops": 20
+  },
+  "Q09aae2a4": {
+    "source": "ubuntu-packaging-guide-html-pt-br",
+    "target": "groff",
+    "hops": 9
+  },
+  "Q0f7ff7e5": {
+    "source": "lcdproc-extra-drivers",
+    "target": "lomiri-desktop-session",
+    "hops": 15
+  },
+  "Q10bff6de": {
+    "source": "hw-probe",
+    "target": "debconf-i18n",
+    "hops": 3
+  },
+  "Q1c5524d0": {
+    "source": "iraf-noao",
+    "target": "modemmanager",
+    "hops": 11
+  },
+  "Q1f42c9ab": {
+    "source": "ros-robot",
+    "target": "signon-ui-service",
+    "hops": 18
+  },
+  "Q31201f34": {
+    "source": "gnome-sushi",
+    "target": "parallel",
+    "hops": 17
+  },
+  "Q40b5b9ab": {
+    "source": "gnome-brave-icon-theme",
+    "target": "livescript",
+    "hops": 19
+  },
+  "Q4a76699e": {
+    "source": "zarchive-tools",
+    "target": "exim4",
+    "hops": 7
+  },
+  "Q4ce384a8": {
+    "source": "zephyr-clients",
+    "target": "groff-base",
+    "hops": 4
+  },
+  "Q50f17035": {
+    "source": "dvdbackup",
+    "target": "links2",
+    "hops": 13
+  },
+  "Q51e92a96": {
+    "source": "zita-bls1",
+    "target": "osinfo-db",
+    "hops": 14
+  },
+  "Q5629c9d1": {
+    "source": "hledger-interest",
+    "target": "cm-super-minimal",
+    "hops": 13
+  },
+  "Q579e4041": {
+    "source": "wike",
+    "target": "manpages",
+    "hops": 5
+  },
+  "Q58d0aea4": {
+    "source": "pnopaste",
+    "target": "ceph-osd",
+    "hops": 17
+  },
+  "Q66955ebc": {
+    "source": "gravit",
+    "target": "ibus-gtk4",
+    "hops": 12
+  },
+  "Q677ceda8": {
+    "source": "daps",
+    "target": "w3m-img",
+    "hops": 2
+  },
+  "Q68019282": {
+    "source": "loqui",
+    "target": "duperemove",
+    "hops": 6
+  },
+  "Q68813da0": {
+    "source": "apt-config-icons-large",
+    "target": "k3b-i18n",
+    "hops": 16
+  },
+  "Q6d8bb0bb": {
+    "source": "ecasound-el",
+    "target": "xfonts-100dpi-transcoded",
+    "hops": 9
+  },
+  "Q70db4241": {
+    "source": "ament-cmake",
+    "target": "festlex-poslex",
+    "hops": 16
+  },
+  "Q70e3078e": {
+    "source": "xiterm+thai",
+    "target": "emacs-intl-fonts",
+    "hops": 3
+  },
+  "Q78724e91": {
+    "source": "stormbaancoureur",
+    "target": "povray",
+    "hops": 8
+  },
+  "Q7d1cb77b": {
+    "source": "cobertura",
+    "target": "ant-optional",
+    "hops": 2
+  },
+  "Q813206c6": {
+    "source": "mcomix",
+    "target": "gnome",
+    "hops": 11
+  },
+  "Q83b8293c": {
+    "source": "rawtherapee",
+    "target": "polkitd",
+    "hops": 4
+  },
+  "Q83c1c31a": {
+    "source": "nrg2iso",
+    "target": "debianutils",
+    "hops": 4
+  },
+  "Q84b2b3d8": {
+    "source": "dovecot-pop3d",
+    "target": "hfsplus",
+    "hops": 16
+  },
+  "Q88292eec": {
+    "source": "kdeutils",
+    "target": "skkdic-extra",
+    "hops": 12
+  },
+  "Q883f16c7": {
+    "source": "dict-freedict-kha-deu",
+    "target": "fcgiwrap",
+    "hops": 19
+  },
+  "Q887d9f59": {
+    "source": "ure",
+    "target": "uno-libs-private",
+    "hops": 1
+  },
+  "Q8a9f7e41": {
+    "source": "appstream-compose",
+    "target": "avahi-autoipd",
+    "hops": 7
+  },
+  "Q8ad733f8": {
+    "source": "safelease",
+    "target": "lp-solve",
+    "hops": 13
+  },
+  "Q8f2905ef": {
+    "source": "gfortran-hppa-linux-gnu",
+    "target": "util-linux",
+    "hops": 8
+  },
+  "Q9cbf688b": {
+    "source": "mtools",
+    "target": "cmigemo",
+    "hops": 8
+  },
+  "Q9dac8c38": {
+    "source": "luajit2",
+    "target": "klibc-utils",
+    "hops": 14
+  },
+  "Qaaadf90c": {
+    "source": "fancontrol",
+    "target": "handlebars",
+    "hops": 19
+  },
+  "Qadb8b18f": {
+    "source": "etm",
+    "target": "at-spi2-core",
+    "hops": 6
+  },
+  "Qb1c47b7e": {
+    "source": "why3-examples",
+    "target": "shim-signed",
+    "hops": 20
+  },
+  "Qb604f392": {
+    "source": "gqlclient",
+    "target": "gnome-shell",
+    "hops": 10
+  },
+  "Qb86e688c": {
+    "source": "finit-sysv",
+    "target": "gobject-introspection",
+    "hops": 17
+  },
+  "Qc07a18bc": {
+    "source": "cl-alexandria",
+    "target": "cl-rt",
+    "hops": 1
+  },
+  "Qc134c2d2": {
+    "source": "mujs",
+    "target": "php8.2-fpm",
+    "hops": 10
+  },
+  "Qc4d69c3c": {
+    "source": "jconvolver",
+    "target": "xvfb",
+    "hops": 11
+  },
+  "Qca058137": {
+    "source": "apertium-oci-fra",
+    "target": "netbase",
+    "hops": 3
+  },
+  "Qcc40f164": {
+    "source": "phpunit-code-unit",
+    "target": "perl",
+    "hops": 5
+  },
+  "Qd77913e9": {
+    "source": "postgrey",
+    "target": "lzma",
+    "hops": 6
+  },
+  "Qe0d82812": {
+    "source": "cutycapt",
+    "target": "shared-mime-info",
+    "hops": 2
+  },
+  "Qe37b62af": {
+    "source": "codequery",
+    "target": "opensp",
+    "hops": 9
+  },
+  "Qe4731ea1": {
+    "source": "x2gothinclient-smartcardrules",
+    "target": "fcheck",
+    "hops": 5
+  },
+  "Qe9dbf714": {
+    "source": "sauce",
+    "target": "ispell",
+    "hops": 10
+  },
+  "Qee3751f9": {
+    "source": "dict-freedict-fra-eng",
+    "target": "goldendict",
+    "hops": 1
+  },
+  "Qef710cc2": {
+    "source": "input-pad",
+    "target": "doxygen-gui",
+    "hops": 20
+  },
+  "Qf00f2e52": {
+    "source": "freedink-engine",
+    "target": "gettext-base",
+    "hops": 7
+  },
+  "Qf5860280": {
+    "source": "dict-freedict-deu-tur",
+    "target": "tcsh",
+    "hops": 18
+  },
+  "Qf954a354": {
+    "source": "bergman",
+    "target": "presage",
+    "hops": 18
+  },
+  "Qfe855ecc": {
+    "source": "kdevelop",
+    "target": "iucode-tool",
+    "hops": 15
+  }
+}

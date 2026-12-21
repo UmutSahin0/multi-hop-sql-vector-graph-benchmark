@@ -1,0 +1,8 @@
+networkx>=3.4,<4
+numpy>=1.26,<3
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+torch>=2.3,<3
+transformers>=4.49,<6
+anthropic>=2.22,<3
+python-dotenv>=1,<2

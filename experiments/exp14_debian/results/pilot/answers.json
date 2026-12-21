@@ -1,0 +1,902 @@
+[
+  {
+    "id": "P2",
+    "method": "sql",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "cproto",
+        "libc6",
+        "debconf",
+        "apt-utils",
+        "apt",
+        "synaptic",
+        "software-properties-gtk",
+        "gnome-software",
+        "gnome-software-plugin-flatpak"
+      ],
+      "fields": [
+        "Depends",
+        "Suggests",
+        "Recommends",
+        "Depends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "cproto",
+          "libc6",
+          "debconf",
+          "apt-utils",
+          "apt",
+          "synaptic",
+          "software-properties-gtk",
+          "gnome-software",
+          "gnome-software-plugin-flatpak"
+        ],
+        "fields": [
+          "Depends",
+          "Suggests",
+          "Recommends",
+          "Depends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P2",
+    "method": "graph_embedding",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "cproto",
+        "libc6",
+        "debconf",
+        "apt-utils",
+        "apt",
+        "synaptic",
+        "software-properties-gtk",
+        "gnome-software",
+        "gnome-software-plugin-flatpak"
+      ],
+      "fields": [
+        "Depends",
+        "Suggests",
+        "Recommends",
+        "Depends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "cproto",
+          "libc6",
+          "debconf",
+          "apt-utils",
+          "apt",
+          "synaptic",
+          "software-properties-gtk",
+          "gnome-software",
+          "gnome-software-plugin-flatpak"
+        ],
+        "fields": [
+          "Depends",
+          "Suggests",
+          "Recommends",
+          "Depends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P2",
+    "method": "vector",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "cproto",
+        "libc6",
+        "debconf",
+        "apt-utils",
+        "apt",
+        "synaptic",
+        "software-properties-gtk",
+        "gnome-software",
+        "gnome-software-plugin-flatpak"
+      ],
+      "fields": [
+        "Depends",
+        "Suggests",
+        "Recommends",
+        "Depends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "cproto",
+          "libc6",
+          "debconf",
+          "apt-utils",
+          "apt",
+          "synaptic",
+          "software-properties-gtk",
+          "gnome-software",
+          "gnome-software-plugin-flatpak"
+        ],
+        "fields": [
+          "Depends",
+          "Suggests",
+          "Recommends",
+          "Depends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P2",
+    "method": "graph",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "cproto",
+        "libc6",
+        "debconf",
+        "apt-utils",
+        "apt",
+        "synaptic",
+        "software-properties-gtk",
+        "gnome-software",
+        "gnome-software-plugin-flatpak"
+      ],
+      "fields": [
+        "Depends",
+        "Suggests",
+        "Recommends",
+        "Depends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "cproto",
+          "libc6",
+          "debconf",
+          "apt-utils",
+          "apt",
+          "synaptic",
+          "software-properties-gtk",
+          "gnome-software",
+          "gnome-software-plugin-flatpak"
+        ],
+        "fields": [
+          "Depends",
+          "Suggests",
+          "Recommends",
+          "Depends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P1",
+    "method": "graph_embedding",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "eukleides",
+        "texlive-pstricks",
+        "texlive-extra-utils",
+        "dvipng"
+      ],
+      "fields": [
+        "Suggests",
+        "Recommends",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "eukleides",
+          "texlive-pstricks",
+          "texlive-extra-utils",
+          "dvipng"
+        ],
+        "fields": [
+          "Suggests",
+          "Recommends",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P1",
+    "method": "vector",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "eukleides",
+        "texlive-pstricks",
+        "texlive-extra-utils",
+        "dvipng"
+      ],
+      "fields": [
+        "Suggests",
+        "Recommends",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "eukleides",
+          "texlive-pstricks",
+          "texlive-extra-utils",
+          "dvipng"
+        ],
+        "fields": [
+          "Suggests",
+          "Recommends",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P1",
+    "method": "graph",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "eukleides",
+        "texlive-pstricks",
+        "texlive-extra-utils",
+        "dvipng"
+      ],
+      "fields": [
+        "Suggests",
+        "Recommends",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "eukleides",
+          "texlive-pstricks",
+          "texlive-extra-utils",
+          "dvipng"
+        ],
+        "fields": [
+          "Suggests",
+          "Recommends",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P1",
+    "method": "sql",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "eukleides",
+        "texlive-pstricks",
+        "texlive-extra-utils",
+        "dvipng"
+      ],
+      "fields": [
+        "Suggests",
+        "Recommends",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "eukleides",
+          "texlive-pstricks",
+          "texlive-extra-utils",
+          "dvipng"
+        ],
+        "fields": [
+          "Suggests",
+          "Recommends",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P4",
+    "method": "vector",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "roundcube-sqlite3",
+        "sqlite3",
+        "libc6",
+        "debconf",
+        "debconf-doc",
+        "debian-policy",
+        "doc-base",
+        "doc-central",
+        "w3m",
+        "w3m-el",
+        "semi",
+        "wl-beta",
+        "notmuch",
+        "mailscripts",
+        "devscripts",
+        "autopkgtest",
+        "lxc",
+        "lxc-templates",
+        "distro-info",
+        "shunit2"
+      ],
+      "fields": [
+        "Depends",
+        "Depends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Recommends",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "roundcube-sqlite3",
+          "sqlite3",
+          "libc6",
+          "debconf",
+          "debconf-doc",
+          "debian-policy",
+          "doc-base",
+          "doc-central",
+          "w3m",
+          "w3m-el",
+          "semi",
+          "wl-beta",
+          "notmuch",
+          "mailscripts",
+          "devscripts",
+          "autopkgtest",
+          "lxc",
+          "lxc-templates",
+          "distro-info",
+          "shunit2"
+        ],
+        "fields": [
+          "Depends",
+          "Depends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Recommends",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P4",
+    "method": "graph",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "roundcube-sqlite3",
+        "sqlite3",
+        "libc6",
+        "debconf",
+        "debconf-doc",
+        "debian-policy",
+        "doc-base",
+        "doc-central",
+        "w3m",
+        "w3m-el",
+        "flim",
+        "wl",
+        "notmuch",
+        "mailscripts",
+        "devscripts",
+        "autopkgtest",
+        "lxc",
+        "lxc-templates",
+        "distro-info",
+        "shunit2"
+      ],
+      "fields": [
+        "Depends",
+        "Depends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Recommends",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "roundcube-sqlite3",
+          "sqlite3",
+          "libc6",
+          "debconf",
+          "debconf-doc",
+          "debian-policy",
+          "doc-base",
+          "doc-central",
+          "w3m",
+          "w3m-el",
+          "flim",
+          "wl",
+          "notmuch",
+          "mailscripts",
+          "devscripts",
+          "autopkgtest",
+          "lxc",
+          "lxc-templates",
+          "distro-info",
+          "shunit2"
+        ],
+        "fields": [
+          "Depends",
+          "Depends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Recommends",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P4",
+    "method": "sql",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "roundcube-sqlite3",
+        "sqlite3",
+        "libc6",
+        "debconf",
+        "debconf-doc",
+        "debian-policy",
+        "doc-base",
+        "doc-central",
+        "w3m",
+        "w3m-el",
+        "flim",
+        "wl",
+        "notmuch",
+        "mailscripts",
+        "devscripts",
+        "autopkgtest",
+        "lxc",
+        "lxc-templates",
+        "distro-info",
+        "shunit2"
+      ],
+      "fields": [
+        "Depends",
+        "Depends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Recommends",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "roundcube-sqlite3",
+          "sqlite3",
+          "libc6",
+          "debconf",
+          "debconf-doc",
+          "debian-policy",
+          "doc-base",
+          "doc-central",
+          "w3m",
+          "w3m-el",
+          "flim",
+          "wl",
+          "notmuch",
+          "mailscripts",
+          "devscripts",
+          "autopkgtest",
+          "lxc",
+          "lxc-templates",
+          "distro-info",
+          "shunit2"
+        ],
+        "fields": [
+          "Depends",
+          "Depends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Recommends",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P4",
+    "method": "graph_embedding",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "roundcube-sqlite3",
+        "sqlite3",
+        "libc6",
+        "debconf",
+        "debconf-doc",
+        "debian-policy",
+        "doc-base",
+        "doc-central",
+        "w3m",
+        "w3m-el",
+        "flim",
+        "wl-beta",
+        "notmuch",
+        "mailscripts",
+        "devscripts",
+        "autopkgtest",
+        "lxc",
+        "lxc-templates",
+        "distro-info",
+        "shunit2"
+      ],
+      "fields": [
+        "Depends",
+        "Depends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Recommends",
+        "Suggests"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "roundcube-sqlite3",
+          "sqlite3",
+          "libc6",
+          "debconf",
+          "debconf-doc",
+          "debian-policy",
+          "doc-base",
+          "doc-central",
+          "w3m",
+          "w3m-el",
+          "flim",
+          "wl-beta",
+          "notmuch",
+          "mailscripts",
+          "devscripts",
+          "autopkgtest",
+          "lxc",
+          "lxc-templates",
+          "distro-info",
+          "shunit2"
+        ],
+        "fields": [
+          "Depends",
+          "Depends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Recommends",
+          "Suggests"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P3",
+    "method": "graph_embedding",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "trace-cmd",
+        "kdepim"
+      ],
+      "fields": [
+        "trace-cmd to kdepim: no declared path found in prior route check (route returned empty)"
+      ]
+    },
+    "visible_routes": []
+  },
+  {
+    "id": "P3",
+    "method": "vector",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "kernelshark",
+        "libc6",
+        "debconf",
+        "apt-utils",
+        "apt",
+        "synaptic",
+        "software-properties-gtk",
+        "xfce4-session",
+        "xscreensaver",
+        "gdm3",
+        "desktop-base",
+        "kde-standard",
+        "kmail",
+        "kdepim-themeeditors"
+      ],
+      "fields": [
+        "Depends",
+        "Suggests",
+        "Recommends",
+        "Depends",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Recommends",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Depends",
+        "Recommends"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "kernelshark",
+          "libc6",
+          "debconf",
+          "apt-utils",
+          "apt",
+          "synaptic",
+          "software-properties-gtk",
+          "xfce4-session",
+          "xscreensaver",
+          "gdm3",
+          "desktop-base",
+          "kde-standard",
+          "kmail",
+          "kdepim-themeeditors"
+        ],
+        "fields": [
+          "Depends",
+          "Suggests",
+          "Recommends",
+          "Depends",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Recommends",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Depends",
+          "Recommends"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P3",
+    "method": "graph",
+    "status": "query_limit",
+    "answer": {},
+    "visible_routes": []
+  },
+  {
+    "id": "P3",
+    "method": "sql",
+    "status": "submit",
+    "answer": {
+      "path": [
+        "kernelshark",
+        "libc6",
+        "debconf",
+        "apt-utils",
+        "apt",
+        "synaptic",
+        "software-properties-gtk",
+        "xfce4-session",
+        "xscreensaver",
+        "gdm3",
+        "desktop-base",
+        "kde-standard",
+        "kmail",
+        "kdepim-themeeditors"
+      ],
+      "fields": [
+        "Depends",
+        "Suggests",
+        "Recommends",
+        "Depends",
+        "Suggests",
+        "Suggests",
+        "Recommends",
+        "Recommends",
+        "Suggests",
+        "Recommends",
+        "Suggests",
+        "Depends",
+        "Recommends"
+      ]
+    },
+    "visible_routes": [
+      {
+        "path": [
+          "kernelshark",
+          "libc6",
+          "debconf",
+          "apt-utils",
+          "apt",
+          "synaptic",
+          "software-properties-gtk",
+          "xfce4-session",
+          "xscreensaver",
+          "gdm3",
+          "desktop-base",
+          "kde-standard",
+          "kmail",
+          "kdepim-themeeditors"
+        ],
+        "fields": [
+          "Depends",
+          "Suggests",
+          "Recommends",
+          "Depends",
+          "Suggests",
+          "Suggests",
+          "Recommends",
+          "Recommends",
+          "Suggests",
+          "Recommends",
+          "Suggests",
+          "Depends",
+          "Recommends"
+        ]
+      }
+    ]
+  }
+]

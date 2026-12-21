@@ -1,0 +1,302 @@
+[
+  {
+    "id": "Q001",
+    "topic": "Which RFC ultimately superseded the November 1995 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1880? Please include the full replacement history."
+  },
+  {
+    "id": "Q002",
+    "topic": "Which RFC ultimately superseded the December 2015 memo on the terminology used in DNS? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 7719? Please include the full replacement history."
+  },
+  {
+    "id": "Q003",
+    "topic": "Which RFC ultimately superseded the June 2022 memo on how RFC editing is organized? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 9280? Please include the full replacement history."
+  },
+  {
+    "id": "Q004",
+    "topic": "Which RFC ultimately superseded the August 1971 memo on ARPA network mailing lists? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 211? Please include the full replacement history."
+  },
+  {
+    "id": "Q005",
+    "topic": "Which RFC ultimately superseded the February 2021 memo on structured HTTP header values? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 8941? Please include the full replacement history."
+  },
+  {
+    "id": "Q006",
+    "topic": "Which RFC ultimately superseded the October 1983 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 870? Please include the full replacement history."
+  },
+  {
+    "id": "Q007",
+    "topic": "Which RFC ultimately superseded the March 2012 memo on registering SPF results for email authentication? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 6577? Please include the full replacement history."
+  },
+  {
+    "id": "Q008",
+    "topic": "Which RFC ultimately superseded the June 1971 memo on transferring files across the network? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 172? Please include the full replacement history."
+  },
+  {
+    "id": "Q009",
+    "topic": "Which RFC ultimately superseded the March 2000 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2600? Please include the full replacement history."
+  },
+  {
+    "id": "Q010",
+    "topic": "Which RFC ultimately superseded the December 1991 memo on monitoring Ethernet interfaces with managed objects? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1284? Please include the full replacement history."
+  },
+  {
+    "id": "Q011",
+    "topic": "Which RFC ultimately superseded the September 1978 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 750? Please include the full replacement history."
+  },
+  {
+    "id": "Q012",
+    "topic": "Which RFC ultimately superseded the July 1995 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1800? Please include the full replacement history."
+  },
+  {
+    "id": "Q013",
+    "topic": "Which RFC ultimately superseded the March 1996 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1920? Please include the full replacement history."
+  },
+  {
+    "id": "Q014",
+    "topic": "Which RFC ultimately superseded the October 1996 memo on selecting and recalling IAB and IESG members? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2027? Please include the full replacement history."
+  },
+  {
+    "id": "Q015",
+    "topic": "Which RFC ultimately superseded the June 1997 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2200? Please include the full replacement history."
+  },
+  {
+    "id": "Q016",
+    "topic": "Which RFC ultimately superseded the February 2012 memo on locating trust anchors for RPKI? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 6490? Please include the full replacement history."
+  },
+  {
+    "id": "Q017",
+    "topic": "Which RFC ultimately superseded the April 1973 memo on the list of socket numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 503? Please include the full replacement history."
+  },
+  {
+    "id": "Q018",
+    "topic": "Which RFC ultimately superseded the May 2001 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2800? Please include the full replacement history."
+  },
+  {
+    "id": "Q019",
+    "topic": "Which RFC ultimately superseded the February 1997 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2000? Please include the full replacement history."
+  },
+  {
+    "id": "Q020",
+    "topic": "Which RFC ultimately superseded the June 1984 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 900? Please include the full replacement history."
+  },
+  {
+    "id": "Q021",
+    "topic": "Which RFC ultimately superseded the October 1989 memo on OSPF routing? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1131? Please include the full replacement history."
+  },
+  {
+    "id": "Q022",
+    "topic": "Which RFC ultimately superseded the October 1983 memo on the official list of protocols? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 880? Please include the full replacement history."
+  },
+  {
+    "id": "Q023",
+    "topic": "Which RFC ultimately superseded the February 1993 memo on extending the SMTP service? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1425? Please include the full replacement history."
+  },
+  {
+    "id": "Q024",
+    "topic": "Which RFC ultimately superseded the October 1993 memo on advice for first-time IETF attendees? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1539? Please include the full replacement history."
+  },
+  {
+    "id": "Q025",
+    "topic": "Which RFC ultimately superseded the November 2020 memo on preventing replay with OCSP nonces? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 8954? Please include the full replacement history."
+  },
+  {
+    "id": "Q026",
+    "topic": "Which RFC ultimately superseded the August 2001 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2900? Please include the full replacement history."
+  },
+  {
+    "id": "Q027",
+    "topic": "Which RFC ultimately superseded the January 1981 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 776? Please include the full replacement history."
+  },
+  {
+    "id": "Q028",
+    "topic": "Which RFC ultimately superseded the August 1982 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 820? Please include the full replacement history."
+  },
+  {
+    "id": "Q029",
+    "topic": "Which RFC ultimately superseded the June 2014 memo on permanent web redirects with status 308? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 7238? Please include the full replacement history."
+  },
+  {
+    "id": "Q030",
+    "topic": "Which RFC ultimately superseded the July 1994 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1610? Please include the full replacement history."
+  },
+  {
+    "id": "Q031",
+    "topic": "Which RFC ultimately superseded the June 2012 memo on the roles in the RFC editorial process? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 6635? Please include the full replacement history."
+  },
+  {
+    "id": "Q032",
+    "topic": "Which RFC ultimately superseded the January 1980 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 762? Please include the full replacement history."
+  },
+  {
+    "id": "Q033",
+    "topic": "Which RFC ultimately superseded the November 1989 memo on carrying different protocols across point-to-point connections? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1134? Please include the full replacement history."
+  },
+  {
+    "id": "Q034",
+    "topic": "Which RFC ultimately superseded the March 1995 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1780? Please include the full replacement history."
+  },
+  {
+    "id": "Q035",
+    "topic": "Which RFC ultimately superseded the May 1998 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2300? Please include the full replacement history."
+  },
+  {
+    "id": "Q036",
+    "topic": "Which RFC ultimately superseded the June 1999 memo on managing certificates in S/MIME? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2632? Please include the full replacement history."
+  },
+  {
+    "id": "Q037",
+    "topic": "Which RFC ultimately superseded the September 2013 memo on reporting message authentication outcomes in email headers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 7001? Please include the full replacement history."
+  },
+  {
+    "id": "Q038",
+    "topic": "Which RFC ultimately superseded the August 2000 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2700? Please include the full replacement history."
+  },
+  {
+    "id": "Q039",
+    "topic": "Which RFC ultimately superseded the July 2021 memo on finding network geolocation feeds? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 9092? Please include the full replacement history."
+  },
+  {
+    "id": "Q040",
+    "topic": "Which RFC ultimately superseded the April 1983 memo on the official protocol list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 840? Please include the full replacement history."
+  },
+  {
+    "id": "Q041",
+    "topic": "Which RFC ultimately superseded the May 2015 memo on handling several stateful DHCPv6 options at once? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 7550? Please include the full replacement history."
+  },
+  {
+    "id": "Q042",
+    "topic": "Which RFC ultimately superseded the December 1985 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 960? Please include the full replacement history."
+  },
+  {
+    "id": "Q043",
+    "topic": "Which RFC ultimately superseded the August 1979 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 758? Please include the full replacement history."
+  },
+  {
+    "id": "Q044",
+    "topic": "Which RFC ultimately superseded the October 1984 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 923? Please include the full replacement history."
+  },
+  {
+    "id": "Q045",
+    "topic": "Which RFC ultimately superseded the September 1981 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 790? Please include the full replacement history."
+  },
+  {
+    "id": "Q046",
+    "topic": "Which RFC ultimately superseded the November 1994 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1720? Please include the full replacement history."
+  },
+  {
+    "id": "Q047",
+    "topic": "Which RFC ultimately superseded the September 1998 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2400? Please include the full replacement history."
+  },
+  {
+    "id": "Q048",
+    "topic": "Which RFC ultimately superseded the May 1979 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 755? Please include the full replacement history."
+  },
+  {
+    "id": "Q049",
+    "topic": "Which RFC ultimately superseded the February 1971 memo on how the NIC distributed working group memos? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 95? Please include the full replacement history."
+  },
+  {
+    "id": "Q050",
+    "topic": "Which RFC ultimately superseded the June 1999 memo on the official Internet protocol standards list? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2500? Please include the full replacement history."
+  },
+  {
+    "id": "Q051",
+    "topic": "Which RFC ultimately superseded the December 1973 memo on assignments of link numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 604? Please include the full replacement history."
+  },
+  {
+    "id": "Q052",
+    "topic": "Which RFC ultimately superseded the January 1993 memo on attending an IETF meeting for the first time? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1391? Please include the full replacement history."
+  },
+  {
+    "id": "Q053",
+    "topic": "Which RFC ultimately superseded the August 2021 memo on managing TACACS+ with YANG? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 9105? Please include the full replacement history."
+  },
+  {
+    "id": "Q054",
+    "topic": "Which RFC ultimately superseded the April 1985 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 943? Please include the full replacement history."
+  },
+  {
+    "id": "Q055",
+    "topic": "Which RFC ultimately superseded the November 1977 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 739? Please include the full replacement history."
+  },
+  {
+    "id": "Q056",
+    "topic": "Which RFC ultimately superseded the September 1980 memo on the registry of assigned protocol numbers? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 770? Please include the full replacement history."
+  },
+  {
+    "id": "Q057",
+    "topic": "Which RFC ultimately superseded the November 1988 memo on retrieving mail with POP3? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 1081? Please include the full replacement history."
+  },
+  {
+    "id": "Q058",
+    "topic": "Which RFC ultimately superseded the September 2000 memo on how IANA allocates DNS parameters? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 2929? Please include the full replacement history."
+  },
+  {
+    "id": "Q059",
+    "topic": "Which RFC ultimately superseded the August 2001 memo on getting started at the IETF? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 3160? Please include the full replacement history."
+  },
+  {
+    "id": "Q060",
+    "topic": "Which RFC ultimately superseded the September 1980 memo on delivering electronic mail between hosts? Please include the full replacement history.",
+    "number": "Which RFC ultimately superseded RFC 772? Please include the full replacement history."
+  }
+]

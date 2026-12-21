@@ -1,0 +1,934 @@
+{
+  "Q001": {
+    "hops": 16,
+    "path": [
+      "RFC1880",
+      "RFC1920",
+      "RFC2000",
+      "RFC2200",
+      "RFC2300",
+      "RFC2400",
+      "RFC2500",
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 9
+  },
+  "Q002": {
+    "hops": 2,
+    "path": [
+      "RFC7719",
+      "RFC8499",
+      "RFC9499"
+    ],
+    "month_size": 18
+  },
+  "Q003": {
+    "hops": 1,
+    "path": [
+      "RFC9280",
+      "RFC9920"
+    ],
+    "month_size": 30
+  },
+  "Q004": {
+    "hops": 5,
+    "path": [
+      "RFC211",
+      "RFC300",
+      "RFC303",
+      "RFC329",
+      "RFC363",
+      "RFC402"
+    ],
+    "month_size": 15
+  },
+  "Q005": {
+    "hops": 1,
+    "path": [
+      "RFC8941",
+      "RFC9651"
+    ],
+    "month_size": 15
+  },
+  "Q006": {
+    "hops": 10,
+    "path": [
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 2
+  },
+  "Q007": {
+    "hops": 3,
+    "path": [
+      "RFC6577",
+      "RFC7001",
+      "RFC7601",
+      "RFC8601"
+    ],
+    "month_size": 34
+  },
+  "Q008": {
+    "hops": 5,
+    "path": [
+      "RFC172",
+      "RFC265",
+      "RFC354",
+      "RFC542",
+      "RFC765",
+      "RFC959"
+    ],
+    "month_size": 12
+  },
+  "Q009": {
+    "hops": 9,
+    "path": [
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 14
+  },
+  "Q010": {
+    "hops": 4,
+    "path": [
+      "RFC1284",
+      "RFC1398",
+      "RFC1623",
+      "RFC1643",
+      "RFC3638"
+    ],
+    "month_size": 11
+  },
+  "Q011": {
+    "hops": 18,
+    "path": [
+      "RFC750",
+      "RFC755",
+      "RFC758",
+      "RFC762",
+      "RFC770",
+      "RFC776",
+      "RFC790",
+      "RFC820",
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 2
+  },
+  "Q012": {
+    "hops": 17,
+    "path": [
+      "RFC1800",
+      "RFC1880",
+      "RFC1920",
+      "RFC2000",
+      "RFC2200",
+      "RFC2300",
+      "RFC2400",
+      "RFC2500",
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 2
+  },
+  "Q013": {
+    "hops": 15,
+    "path": [
+      "RFC1920",
+      "RFC2000",
+      "RFC2200",
+      "RFC2300",
+      "RFC2400",
+      "RFC2500",
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 8
+  },
+  "Q014": {
+    "hops": 5,
+    "path": [
+      "RFC2027",
+      "RFC2282",
+      "RFC2727",
+      "RFC3777",
+      "RFC7437",
+      "RFC8713"
+    ],
+    "month_size": 40
+  },
+  "Q015": {
+    "hops": 13,
+    "path": [
+      "RFC2200",
+      "RFC2300",
+      "RFC2400",
+      "RFC2500",
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 17
+  },
+  "Q016": {
+    "hops": 2,
+    "path": [
+      "RFC6490",
+      "RFC7730",
+      "RFC8630"
+    ],
+    "month_size": 46
+  },
+  "Q017": {
+    "hops": 20,
+    "path": [
+      "RFC503",
+      "RFC739",
+      "RFC750",
+      "RFC755",
+      "RFC758",
+      "RFC762",
+      "RFC770",
+      "RFC776",
+      "RFC790",
+      "RFC820",
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 13
+  },
+  "Q018": {
+    "hops": 7,
+    "path": [
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 8
+  },
+  "Q019": {
+    "hops": 14,
+    "path": [
+      "RFC2000",
+      "RFC2200",
+      "RFC2300",
+      "RFC2400",
+      "RFC2500",
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 16
+  },
+  "Q020": {
+    "hops": 9,
+    "path": [
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 4
+  },
+  "Q021": {
+    "hops": 4,
+    "path": [
+      "RFC1131",
+      "RFC1247",
+      "RFC1583",
+      "RFC2178",
+      "RFC2328"
+    ],
+    "month_size": 8
+  },
+  "Q022": {
+    "hops": 6,
+    "path": [
+      "RFC880",
+      "RFC901",
+      "RFC924",
+      "RFC944",
+      "RFC961",
+      "RFC991",
+      "RFC1011"
+    ],
+    "month_size": 2
+  },
+  "Q023": {
+    "hops": 4,
+    "path": [
+      "RFC1425",
+      "RFC1651",
+      "RFC1869",
+      "RFC2821",
+      "RFC5321"
+    ],
+    "month_size": 15
+  },
+  "Q024": {
+    "hops": 5,
+    "path": [
+      "RFC1539",
+      "RFC1718",
+      "RFC3160",
+      "RFC4677",
+      "RFC6722",
+      "RFC9592"
+    ],
+    "month_size": 16
+  },
+  "Q025": {
+    "hops": 1,
+    "path": [
+      "RFC8954",
+      "RFC9654"
+    ],
+    "month_size": 22
+  },
+  "Q026": {
+    "hops": 6,
+    "path": [
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 21
+  },
+  "Q027": {
+    "hops": 13,
+    "path": [
+      "RFC776",
+      "RFC790",
+      "RFC820",
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 3
+  },
+  "Q028": {
+    "hops": 11,
+    "path": [
+      "RFC820",
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 6
+  },
+  "Q029": {
+    "hops": 2,
+    "path": [
+      "RFC7238",
+      "RFC7538",
+      "RFC9110"
+    ],
+    "month_size": 43
+  },
+  "Q030": {
+    "hops": 20,
+    "path": [
+      "RFC1610",
+      "RFC1720",
+      "RFC1780",
+      "RFC1800",
+      "RFC1880",
+      "RFC1920",
+      "RFC2000",
+      "RFC2200",
+      "RFC2300",
+      "RFC2400",
+      "RFC2500",
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 25
+  },
+  "Q031": {
+    "hops": 3,
+    "path": [
+      "RFC6635",
+      "RFC8728",
+      "RFC9280",
+      "RFC9920"
+    ],
+    "month_size": 26
+  },
+  "Q032": {
+    "hops": 15,
+    "path": [
+      "RFC762",
+      "RFC770",
+      "RFC776",
+      "RFC790",
+      "RFC820",
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 3
+  },
+  "Q033": {
+    "hops": 4,
+    "path": [
+      "RFC1134",
+      "RFC1171",
+      "RFC1331",
+      "RFC1548",
+      "RFC1661"
+    ],
+    "month_size": 4
+  },
+  "Q034": {
+    "hops": 18,
+    "path": [
+      "RFC1780",
+      "RFC1800",
+      "RFC1880",
+      "RFC1920",
+      "RFC2000",
+      "RFC2200",
+      "RFC2300",
+      "RFC2400",
+      "RFC2500",
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 25
+  },
+  "Q035": {
+    "hops": 12,
+    "path": [
+      "RFC2300",
+      "RFC2400",
+      "RFC2500",
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 16
+  },
+  "Q036": {
+    "hops": 3,
+    "path": [
+      "RFC2632",
+      "RFC3850",
+      "RFC5750",
+      "RFC8550"
+    ],
+    "month_size": 41
+  },
+  "Q037": {
+    "hops": 2,
+    "path": [
+      "RFC7001",
+      "RFC7601",
+      "RFC8601"
+    ],
+    "month_size": 23
+  },
+  "Q038": {
+    "hops": 8,
+    "path": [
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 21
+  },
+  "Q039": {
+    "hops": 1,
+    "path": [
+      "RFC9092",
+      "RFC9632"
+    ],
+    "month_size": 18
+  },
+  "Q040": {
+    "hops": 7,
+    "path": [
+      "RFC840",
+      "RFC880",
+      "RFC901",
+      "RFC924",
+      "RFC944",
+      "RFC961",
+      "RFC991",
+      "RFC1011"
+    ],
+    "month_size": 3
+  },
+  "Q041": {
+    "hops": 2,
+    "path": [
+      "RFC7550",
+      "RFC8415",
+      "RFC9915"
+    ],
+    "month_size": 36
+  },
+  "Q042": {
+    "hops": 6,
+    "path": [
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 8
+  },
+  "Q043": {
+    "hops": 16,
+    "path": [
+      "RFC758",
+      "RFC762",
+      "RFC770",
+      "RFC776",
+      "RFC790",
+      "RFC820",
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 1
+  },
+  "Q044": {
+    "hops": 8,
+    "path": [
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 10
+  },
+  "Q045": {
+    "hops": 12,
+    "path": [
+      "RFC790",
+      "RFC820",
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 11
+  },
+  "Q046": {
+    "hops": 19,
+    "path": [
+      "RFC1720",
+      "RFC1780",
+      "RFC1800",
+      "RFC1880",
+      "RFC1920",
+      "RFC2000",
+      "RFC2200",
+      "RFC2300",
+      "RFC2400",
+      "RFC2500",
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 15
+  },
+  "Q047": {
+    "hops": 11,
+    "path": [
+      "RFC2400",
+      "RFC2500",
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 20
+  },
+  "Q048": {
+    "hops": 17,
+    "path": [
+      "RFC755",
+      "RFC758",
+      "RFC762",
+      "RFC770",
+      "RFC776",
+      "RFC790",
+      "RFC820",
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 1
+  },
+  "Q049": {
+    "hops": 8,
+    "path": [
+      "RFC95",
+      "RFC155",
+      "RFC168",
+      "RFC211",
+      "RFC300",
+      "RFC303",
+      "RFC329",
+      "RFC363",
+      "RFC402"
+    ],
+    "month_size": 11
+  },
+  "Q050": {
+    "hops": 10,
+    "path": [
+      "RFC2500",
+      "RFC2600",
+      "RFC2700",
+      "RFC2800",
+      "RFC2900",
+      "RFC3000",
+      "RFC3300",
+      "RFC3600",
+      "RFC3700",
+      "RFC5000",
+      "RFC7100"
+    ],
+    "month_size": 41
+  },
+  "Q051": {
+    "hops": 20,
+    "path": [
+      "RFC604",
+      "RFC739",
+      "RFC750",
+      "RFC755",
+      "RFC758",
+      "RFC762",
+      "RFC770",
+      "RFC776",
+      "RFC790",
+      "RFC820",
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 12
+  },
+  "Q052": {
+    "hops": 6,
+    "path": [
+      "RFC1391",
+      "RFC1539",
+      "RFC1718",
+      "RFC3160",
+      "RFC4677",
+      "RFC6722",
+      "RFC9592"
+    ],
+    "month_size": 25
+  },
+  "Q053": {
+    "hops": 1,
+    "path": [
+      "RFC9105",
+      "RFC9950"
+    ],
+    "month_size": 28
+  },
+  "Q054": {
+    "hops": 7,
+    "path": [
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 4
+  },
+  "Q055": {
+    "hops": 19,
+    "path": [
+      "RFC739",
+      "RFC750",
+      "RFC755",
+      "RFC758",
+      "RFC762",
+      "RFC770",
+      "RFC776",
+      "RFC790",
+      "RFC820",
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 5
+  },
+  "Q056": {
+    "hops": 14,
+    "path": [
+      "RFC770",
+      "RFC776",
+      "RFC790",
+      "RFC820",
+      "RFC870",
+      "RFC900",
+      "RFC923",
+      "RFC943",
+      "RFC960",
+      "RFC990",
+      "RFC1010",
+      "RFC1060",
+      "RFC1340",
+      "RFC1700",
+      "RFC3232"
+    ],
+    "month_size": 4
+  },
+  "Q057": {
+    "hops": 4,
+    "path": [
+      "RFC1081",
+      "RFC1225",
+      "RFC1460",
+      "RFC1725",
+      "RFC1939"
+    ],
+    "month_size": 7
+  },
+  "Q058": {
+    "hops": 3,
+    "path": [
+      "RFC2929",
+      "RFC5395",
+      "RFC6195",
+      "RFC6895"
+    ],
+    "month_size": 45
+  },
+  "Q059": {
+    "hops": 3,
+    "path": [
+      "RFC3160",
+      "RFC4677",
+      "RFC6722",
+      "RFC9592"
+    ],
+    "month_size": 21
+  },
+  "Q060": {
+    "hops": 5,
+    "path": [
+      "RFC772",
+      "RFC780",
+      "RFC788",
+      "RFC821",
+      "RFC2821",
+      "RFC5321"
+    ],
+    "month_size": 4
+  }
+}
